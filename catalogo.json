@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 3,
-  "fecha": "2026-12-08T02:57:04.363Z",
+  "secuencia": 4,
+  "fecha": "2026-12-08T20:41:29.006Z",
   "modulos": [
     {
       "ficha": {
@@ -84,6 +84,34 @@
         {
           "version": "1.0.0",
           "fecha": "2026-12-07",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "texto",
+        "nombre": "Texto",
+        "version": "1.0.0",
+        "categoria": "estudio",
+        "resumen": "Apuntes con formato e imágenes que el texto rodea.",
+        "descripcion": "Escribe apuntes con títulos, listas, casillas y citas. Pega, arrastra o inserta imágenes y acomódalas a la izquierda, a la derecha o al centro: el texto las rodea solo. Muévelas arrastrándolas entre los renglones y agrándalas desde su esquina. Tus textos se guardan solos y se sincronizan con tu Drive.",
+        "color": "#22b8cf",
+        "nucleoMinimo": "0.2.0",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/texto-1.0.0.nexomod",
+      "sha256": "468da5723afa82690ce1eec0c01583da9fb2e8a725f4457cffe03d23d876ec1c",
+      "tamano": 206057,
+      "publicado": "2026-12-08",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-08",
           "cambios": "Version 1"
         }
       ]
