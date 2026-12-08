@@ -1,0 +1,36 @@
+{
+  "formato": 1,
+  "secuencia": 1,
+  "fecha": "2026-12-08T02:10:00.196Z",
+  "modulos": [
+    {
+      "ficha": {
+        "id": "prueba",
+        "nombre": "Módulo de prueba",
+        "version": "1.0.0",
+        "categoria": "estudio",
+        "resumen": "Prueba que los módulos funcionan y que se quedan en su espacio.",
+        "descripcion": "Un módulo chiquito para comprobar que todo funciona: guarda notas y un contador, copia texto, muestra un aviso, y tiene botones que intentan cosas PROHIBIDAS (leer datos de otro módulo, conectarse a internet, tocar la ventana de Nexo…) para comprobar que Nexo las bloquea.",
+        "color": "#39e0c0",
+        "nucleoMinimo": "0.1.0",
+        "permisos": [
+          "notificaciones",
+          "portapapeles"
+        ],
+        "aprovecha": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/prueba-1.0.0.nexomod",
+      "sha256": "1d52077e4422665f20aa87e93c8967975be28eb85809a3c2af759676f1cca62f",
+      "tamano": 137689,
+      "publicado": "2026-12-07",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-07",
+          "cambios": "Primera version"
+        }
+      ]
+    }
+  ]
+}
