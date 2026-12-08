@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 2,
-  "fecha": "2026-12-08T02:56:14.515Z",
+  "secuencia": 3,
+  "fecha": "2026-12-08T02:57:04.363Z",
   "modulos": [
     {
       "ficha": {
@@ -46,6 +46,45 @@
           "version": "1.0.0",
           "fecha": "2026-12-07",
           "cambios": "Primera version"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "prueba-b",
+        "nombre": "Módulo de prueba B",
+        "version": "1.0.0",
+        "categoria": "estudio",
+        "resumen": "Prueba las conexiones: lee las notas del Módulo de prueba y le manda saludos.",
+        "descripcion": "Un módulo chiquito para comprobar que dos módulos se pueden conectar: muestra las notas que comparte el Módulo de prueba (al momento, aunque esté cerrado) y le deja saludos en su buzón. También intenta cosas que NO declaró para comprobar que Nexo las bloquea.",
+        "color": "#9a6cff",
+        "nucleoMinimo": "0.1.0",
+        "permisos": [],
+        "aprovecha": [
+          {
+            "con": "prueba",
+            "texto": "Lee las notas del Módulo de prueba y le manda saludos",
+            "lee": [
+              "notas"
+            ],
+            "envia": [
+              "saludo"
+            ]
+          }
+        ],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/prueba-b-1.0.0.nexomod",
+      "sha256": "d0adc444309f5644c7211bd0d37b97d88060fb17e61ec24ced22ac6b0b9fda50",
+      "tamano": 137919,
+      "publicado": "2026-12-07",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-07",
+          "cambios": "Version 1"
         }
       ]
     }
