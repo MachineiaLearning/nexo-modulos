@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 41,
-  "fecha": "2026-12-10T17:50:48.464Z",
+  "secuencia": 42,
+  "fecha": "2026-12-10T18:49:11.758Z",
   "modulos": [
     {
       "ficha": {
@@ -433,7 +433,7 @@
       "ficha": {
         "id": "mazo",
         "nombre": "Mazo",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "estudio",
         "resumen": "Tarjetas para memorizar con repaso espaciado y para jugar trivia.",
         "descripcion": "Crea mazos de tarjetas y úsalos de dos formas. REPASAR: voltea la tarjeta y califícate (No lo sé, Difícil, Bien, Fácil); cada una vuelve en su día y las que dominas pasan a mensuales. Elige qué días y cada cuántas semanas toca cada mazo, y días propios por categoría. JUGAR: respuesta escrita u opción múltiple con la carta que gira, contrarreloj, puntos y racha, modo examen y pistas. Con imágenes, explicación, estadísticas, importar desde Anki o una lista pegada, y exportar tu mazo. Se sincroniza con tu Drive.",
@@ -471,11 +471,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/mazo-1.2.0.nexomod",
-      "sha256": "df9bf826ce12007e2b7d486f5c147dae40eb3367f5ba6ccde97c61c970a31449",
-      "tamano": 166626,
+      "paquete": "paquetes/mazo-1.3.0.nexomod",
+      "sha256": "e77fbd05096cb8ad440964117d93b443b9b6b7b0413743eb841e95976cfe7221",
+      "tamano": 169224,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-10",
+          "cambios": "Hoja de dibujado"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-10",
