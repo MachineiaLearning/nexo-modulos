@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 39,
-  "fecha": "2026-12-10T17:50:01.158Z",
+  "secuencia": 40,
+  "fecha": "2026-12-10T17:50:28.859Z",
   "modulos": [
     {
       "ficha": {
@@ -696,14 +696,26 @@
       "ficha": {
         "id": "dibujo",
         "nombre": "Dibujo",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "estudio",
         "resumen": "Lienzo sin bordes con lápiz, formas, texto, bote de pintura y capas.",
         "descripcion": "Dibuja en un lienzo sin bordes con mouse o lápiz digital (con presión). Lápiz, resaltador, goma con su propio tamaño, líneas, flechas, rectángulos y círculos, texto y bote de pintura que rellena áreas cerradas. Selecciona para mover, escalar, girar, voltear o duplicar. Trabaja con capas (ocultar, bloquear, ordenar), elige el fondo (liso, cuadrícula o puntos; oscuro o claro) y exporta en PNG. Tus dibujos se ordenan en carpetas con miniaturas. Se sincroniza con tu Drive.",
         "color": "#ffb86b",
         "nucleoMinimo": "0.6.0",
         "permisos": [],
-        "aprovecha": [],
+        "aprovecha": [
+          {
+            "con": "cuaderno",
+            "texto": "Saber qué dibujos están en carpetas del Cuaderno (modo carpeta)",
+            "lee": [
+              "lugares"
+            ],
+            "envia": [
+              "agregar",
+              "ver"
+            ]
+          }
+        ],
         "comparte": [
           {
             "clave": "elementos",
@@ -722,11 +734,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/dibujo-1.1.0.nexomod",
-      "sha256": "92365360c8759b9e7b9f38bbd8f494b7c5cc3b94b6f9fc9f57ac264ad5dfbdf0",
-      "tamano": 162704,
+      "paquete": "paquetes/dibujo-1.2.0.nexomod",
+      "sha256": "2dc827396f1ea64366e650b6083db7819c1e025675a03ee51b70135735b259cc",
+      "tamano": 164558,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-09",
