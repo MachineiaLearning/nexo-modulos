@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 18,
-  "fecha": "2026-12-10T01:08:22.638Z",
+  "secuencia": 19,
+  "fecha": "2026-12-10T01:40:17.063Z",
   "modulos": [
     {
       "ficha": {
@@ -379,6 +379,34 @@
           "fecha": "2026-12-09",
           "cambios": "Fixed"
         },
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-09",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "dibujo",
+        "nombre": "Dibujo",
+        "version": "1.0.0",
+        "categoria": "estudio",
+        "resumen": "Lienzo sin bordes con lápiz, formas, texto, bote de pintura y capas.",
+        "descripcion": "Dibuja en un lienzo sin bordes con mouse o lápiz digital (con presión). Lápiz, resaltador, goma con su propio tamaño, líneas, flechas, rectángulos y círculos, texto y bote de pintura que rellena áreas cerradas. Selecciona para mover, escalar, girar, voltear o duplicar. Trabaja con capas (ocultar, bloquear, ordenar), elige el fondo (liso, cuadrícula o puntos; oscuro o claro) y exporta en PNG. Tus dibujos se ordenan en carpetas con miniaturas. Se sincroniza con tu Drive.",
+        "color": "#ffb86b",
+        "nucleoMinimo": "0.6.0",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/dibujo-1.0.0.nexomod",
+      "sha256": "e8d4f9e2749680e9ca104d21132346a65786d4b72c30c91a390507218558b89a",
+      "tamano": 162305,
+      "publicado": "2026-12-09",
+      "versiones": [
         {
           "version": "1.0.0",
           "fecha": "2026-12-09",
