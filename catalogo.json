@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 29,
-  "fecha": "2026-12-10T02:37:24.512Z",
+  "secuencia": 30,
+  "fecha": "2026-12-10T02:38:04.107Z",
   "modulos": [
     {
       "ficha": {
@@ -449,7 +449,7 @@
       "ficha": {
         "id": "calendario",
         "nombre": "Calendario",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "organizacion",
         "resumen": "Planea tu semana, marca lo que sí hiciste y mira tus totales de sueño y actividad.",
         "descripcion": "Acomoda tus actividades en la semana arrastrando, con actividades que se repiten (lun, mié, vie…) y varios calendarios (Escuela, Trabajo…) que puedes ver juntos. Marca cada actividad como hecha o no hecha y mira los totales de la semana o del mes: sueño promedio, horas hechas contra planeadas, % cumplido y horas por actividad. Vista de mes, copiar la semana anterior y sincronización con tu Drive.",
@@ -457,20 +457,38 @@
         "nucleoMinimo": "0.4.0",
         "permisos": [],
         "aprovecha": [],
-        "comparte": [],
+        "comparte": [
+          {
+            "clave": "elementos",
+            "texto": "La lista de tus calendarios (para el Cuaderno)"
+          }
+        ],
         "recibe": [
           {
             "tipo": "actividad",
             "texto": "Poner actividades planeadas en tu calendario"
+          },
+          {
+            "tipo": "abrir",
+            "texto": "Abrir uno de tus calendarios"
+          },
+          {
+            "tipo": "crear",
+            "texto": "Crear un calendario nuevo"
           }
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/calendario-1.0.0.nexomod",
-      "sha256": "a599868f0bf293fd796cf318a29c8b40e10dd0a6dfae0340fc7937d6328ae596",
-      "tamano": 154154,
+      "paquete": "paquetes/calendario-1.1.0.nexomod",
+      "sha256": "daa1c384cc846881f2f8b64161f24cd481bd5452876c5188a8ca0a357cdecd07",
+      "tamano": 154563,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-09",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-09",
