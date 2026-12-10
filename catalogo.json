@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 43,
-  "fecha": "2026-12-10T19:01:07.000Z",
+  "secuencia": 44,
+  "fecha": "2026-12-10T20:23:20.990Z",
   "modulos": [
     {
       "ficha": {
@@ -938,6 +938,48 @@
           "version": "1.0.0",
           "fecha": "2026-12-09",
           "cambios": "..Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "objetivos",
+        "nombre": "Objetivos",
+        "version": "1.0.0",
+        "categoria": "personal",
+        "resumen": "Tus metas por áreas de vida, con tareas, números, rachas y lo que toca hoy.",
+        "descripcion": "Anota lo que quieres lograr y mide el avance de tres formas: por TAREAS (en misiones), con un NÚMERO (ahorrar $10,000, bajar de 80 a 72 kg; con gráfica) o que SE REPITE (3 libros al mes; con racha). Divide una meta grande en submetas, pon hitos que se marcan solos y agrupa todo por áreas de vida para ver cuáles tienes descuidadas. A la derecha siempre ves lo atrasado, lo de hoy y lo que viene. Con estadísticas e historial, deshacer y sincronización con tu Drive.",
+        "color": "#fd7e14",
+        "nucleoMinimo": "0.4.0",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [
+          {
+            "clave": "agenda",
+            "texto": "Tus tareas con fecha y tus fechas límite (para el Calendario)"
+          }
+        ],
+        "recibe": [
+          {
+            "tipo": "marcar",
+            "texto": "Marcar una tarea como hecha o pendiente"
+          },
+          {
+            "tipo": "abrir",
+            "texto": "Abrir uno de tus objetivos"
+          }
+        ],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/objetivos-1.0.0.nexomod",
+      "sha256": "cef506944114054b8f9aa5fac8526cdaae38120ba509bd564cfd38074fbb1a72",
+      "tamano": 154052,
+      "publicado": "2026-12-10",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-10",
+          "cambios": "Version 1"
         }
       ]
     }
