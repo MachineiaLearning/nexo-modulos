@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 54,
-  "fecha": "2026-12-10T21:53:34.403Z",
+  "secuencia": 55,
+  "fecha": "2026-12-10T22:37:17.618Z",
   "modulos": [
     {
       "ficha": {
@@ -1293,6 +1293,36 @@
       "paquete": "paquetes/proyectos-1.0.0.nexomod",
       "sha256": "9b7bb9e8105223010788a867ca6d1e6f0d21a6d4cbd34f4b762e4f6844746515",
       "tamano": 160839,
+      "publicado": "2026-12-10",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-10",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "finanzas",
+        "nombre": "Finanzas",
+        "version": "1.0.0",
+        "categoria": "organizacion",
+        "resumen": "Tu dinero claro: cuentas, tarjetas, apartados, presupuestos, pagos fijos y préstamos.",
+        "descripcion": "Lleva tu efectivo, tus cuentas y tus tarjetas en un solo lugar y mira siempre cuánto tienes de verdad disponible. Aparta dinero para pagar una tarjeta o para una meta sin que salga de su cuenta. Con las tarjetas de crédito ves cuánto debes, cuándo se paga y cuánto te falta, con compras a meses. Anota gastos e ingresos con su recibo, pon presupuestos por categoría, lleva tus suscripciones (se anotan solas), tu sueldo y tus pagos fijos, y lo que te deben o debes. Con un resumen en gráficas, deshacer y sincronización con tu Drive. No se conecta con ningún banco.",
+        "color": "#5fd38a",
+        "nucleoMinimo": "0.8.0",
+        "permisos": [
+          "abrir-documentos"
+        ],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/finanzas-1.0.0.nexomod",
+      "sha256": "64fdfca74e637834dbd2d559bb120404c6992055aa43e0ead8becf87f23464db",
+      "tamano": 161333,
       "publicado": "2026-12-10",
       "versiones": [
         {
