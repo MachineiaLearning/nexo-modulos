@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 25,
-  "fecha": "2026-12-10T02:35:16.902Z",
+  "secuencia": 26,
+  "fecha": "2026-12-10T02:35:56.183Z",
   "modulos": [
     {
       "ficha": {
@@ -338,7 +338,7 @@
       "ficha": {
         "id": "mindmap",
         "nombre": "MindMap",
-        "version": "1.0.1",
+        "version": "1.1.0",
         "categoria": "estudio",
         "resumen": "Mapas de ideas con ramas, imágenes, iconos y modo presentación.",
         "descripcion": "Organiza tus ideas en mapas: idea central, ramas de colores, ideas sueltas conectadas como referencia y líneas extra con texto. Cada idea puede llevar icono, imagen, categoría, descripción, notas y links. Ordénalo a los lados, a la derecha o hacia abajo, y elige su estilo: Neón, Orgánico o Tarjetas. Busca dentro del mapa, preséntalo rama por rama y expórtalo como PNG, SVG o esquema Markdown (que también puedes importar). Con atajos de teclado para trabajar rápido. Se sincroniza con tu Drive.",
@@ -348,15 +348,34 @@
           "enlaces"
         ],
         "aprovecha": [],
-        "comparte": [],
-        "recibe": [],
+        "comparte": [
+          {
+            "clave": "elementos",
+            "texto": "La lista de tus mapas (para el Cuaderno)"
+          }
+        ],
+        "recibe": [
+          {
+            "tipo": "abrir",
+            "texto": "Abrir uno de tus mapas"
+          },
+          {
+            "tipo": "crear",
+            "texto": "Crear un mapa nuevo"
+          }
+        ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/mindmap-1.0.1.nexomod",
-      "sha256": "46e397f7f7d398488f8fd53a61cd7be18477e604888052afc64d1bd09d9f2f7c",
-      "tamano": 163138,
+      "paquete": "paquetes/mindmap-1.1.0.nexomod",
+      "sha256": "5fb04f547f5359be51c79cf62e496de7be03dd38d2a1d67e2a456bc5a7581dc6",
+      "tamano": 163575,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-09",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.0.1",
           "fecha": "2026-12-09",
