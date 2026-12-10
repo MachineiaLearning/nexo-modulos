@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 50,
-  "fecha": "2026-12-10T21:04:55.874Z",
+  "secuencia": 51,
+  "fecha": "2026-12-10T21:52:06.500Z",
   "modulos": [
     {
       "ficha": {
@@ -1145,6 +1145,102 @@
       "paquete": "paquetes/documentos-1.0.0.nexomod",
       "sha256": "b7b61c860290e9b07f57efb0533b131a030afc40c4290e71c1a037a3359ded01",
       "tamano": 675538,
+      "publicado": "2026-12-10",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-10",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "proyectos",
+        "nombre": "Proyectos",
+        "version": "1.0.0",
+        "categoria": "organizacion",
+        "resumen": "Tableros con columnas para tus proyectos: tareas, pasos, archivos, tiempo y avance.",
+        "descripcion": "Organiza cada proyecto en un tablero: arrastra sus tareas entre columnas y mira cuánto llevas. Cada tarea tiene pasos, notas, comentarios, imágenes y archivos, etiquetas de color, fecha límite, hora para trabajarla y cronómetro. Marca qué tarea espera a otra. Míralo como tablero, lista, calendario o historial, y lo próximo de todos tus proyectos junto. Con plantillas (videojuego, escuela, programa, video o las tuyas), deshacer y sincronización con tu Drive. Se conecta con el Calendario, Objetivos, Documentos, Artículos y el Cuaderno.",
+        "color": "#b48cff",
+        "nucleoMinimo": "0.8.0",
+        "permisos": [
+          "abrir-documentos"
+        ],
+        "aprovecha": [
+          {
+            "con": "cuaderno",
+            "texto": "Saber qué proyectos están en carpetas del Cuaderno (modo carpeta)",
+            "lee": [
+              "lugares"
+            ],
+            "envia": [
+              "agregar",
+              "ver"
+            ]
+          },
+          {
+            "con": "objetivos",
+            "texto": "Ligar un proyecto a uno de tus objetivos",
+            "lee": [
+              "abiertos"
+            ],
+            "envia": []
+          },
+          {
+            "con": "documentos",
+            "texto": "Vincular tus documentos a un proyecto y abrirlos",
+            "lee": [
+              "elementos"
+            ],
+            "envia": [
+              "abrir"
+            ]
+          },
+          {
+            "con": "articulos",
+            "texto": "Vincular tus artículos a un proyecto y abrirlos",
+            "lee": [
+              "elementos"
+            ],
+            "envia": [
+              "abrir"
+            ]
+          }
+        ],
+        "comparte": [
+          {
+            "clave": "elementos",
+            "texto": "La lista de tus proyectos (para el Cuaderno)"
+          },
+          {
+            "clave": "agenda",
+            "texto": "Las fechas de tus proyectos y tareas (para el Calendario)"
+          },
+          {
+            "clave": "avances",
+            "texto": "Cuánto llevan los proyectos que tienen un objetivo (para Objetivos)"
+          }
+        ],
+        "recibe": [
+          {
+            "tipo": "abrir",
+            "texto": "Abrir uno de tus proyectos o tareas"
+          },
+          {
+            "tipo": "crear",
+            "texto": "Crear un proyecto nuevo"
+          },
+          {
+            "tipo": "marcar",
+            "texto": "Marcar una tarea como terminada o pendiente"
+          }
+        ],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/proyectos-1.0.0.nexomod",
+      "sha256": "9b7bb9e8105223010788a867ca6d1e6f0d21a6d4cbd34f4b762e4f6844746515",
+      "tamano": 160839,
       "publicado": "2026-12-10",
       "versiones": [
         {
