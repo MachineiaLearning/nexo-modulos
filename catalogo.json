@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 16,
-  "fecha": "2026-12-09T22:17:34.310Z",
+  "secuencia": 17,
+  "fecha": "2026-12-10T00:41:16.475Z",
   "modulos": [
     {
       "ficha": {
@@ -349,7 +349,7 @@
       "ficha": {
         "id": "articulos",
         "nombre": "Artículos",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "estudio",
         "resumen": "Tu base de conocimiento: artículos en Markdown enlazados con [[ ]], carpetas, etiquetas y mapa de enlaces.",
         "descripcion": "Escribe en Markdown y míralo con formato mientras escribes. Enlaza artículos con [[Título]], mira quién menciona a cada uno y cuáles se parecen, y recórrelos en el mapa de enlaces. Organiza en carpetas con subcarpetas y #etiquetas, salta por el índice de cada artículo y empieza desde plantillas. Pega imágenes dentro del texto (cada una puede tener su ficha: personaje, lugar u objeto, con relaciones y menciones con @), adjunta documentos (PDF, Word, Excel…) que se abren con su programa y links web. Guarda versiones anteriores que puedes restaurar. Se sincroniza con tu Drive.",
@@ -364,11 +364,16 @@
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/articulos-1.0.0.nexomod",
-      "sha256": "8eaa1c55f7455278b159084e516e09eaf2eaacebbb0f3ff20616dbe31a36a9c6",
-      "tamano": 344911,
+      "paquete": "paquetes/articulos-1.1.0.nexomod",
+      "sha256": "53295dfc33cc872fdd151466a7699b16209f679ae23ffb1b77f2eb7275d589c8",
+      "tamano": 347381,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-09",
+          "cambios": "Fixed"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-09",
