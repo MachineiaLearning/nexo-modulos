@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 20,
-  "fecha": "2026-12-10T02:17:24.067Z",
+  "secuencia": 21,
+  "fecha": "2026-12-10T02:18:09.929Z",
   "modulos": [
     {
       "ficha": {
@@ -92,7 +92,7 @@
       "ficha": {
         "id": "texto",
         "nombre": "Texto",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "estudio",
         "resumen": "Apuntes con formato e imágenes que el texto rodea.",
         "descripcion": "Escribe apuntes con títulos, tamaños, colores, marcatextos, links, alineado, listas, casillas y citas. Pega, arrastra o inserta imágenes y acomódalas a la izquierda, a la derecha o al centro: el texto las rodea solo. Muévelas arrastrándolas entre los renglones y agrándalas desde su esquina. Tus textos se guardan solos y se sincronizan con tu Drive.",
@@ -102,15 +102,34 @@
           "enlaces"
         ],
         "aprovecha": [],
-        "comparte": [],
-        "recibe": [],
+        "comparte": [
+          {
+            "clave": "elementos",
+            "texto": "La lista de tus textos (para el Cuaderno)"
+          }
+        ],
+        "recibe": [
+          {
+            "tipo": "abrir",
+            "texto": "Abrir uno de tus textos"
+          },
+          {
+            "tipo": "crear",
+            "texto": "Crear un texto nuevo"
+          }
+        ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/texto-1.1.0.nexomod",
-      "sha256": "2bd9113f79a6f324681fd740200f72fcd0cce3a530f83f41ebc2f679f675dd96",
-      "tamano": 210745,
+      "paquete": "paquetes/texto-1.2.0.nexomod",
+      "sha256": "327065d9bac3daccdf4670b9682a4100a6d6dde82f5199ab34f0a240b403edb9",
+      "tamano": 211216,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-09",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-08",
