@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 37,
-  "fecha": "2026-12-10T17:43:55.056Z",
+  "secuencia": 38,
+  "fecha": "2026-12-10T17:49:36.948Z",
   "modulos": [
     {
       "ficha": {
@@ -726,7 +726,7 @@
       "ficha": {
         "id": "cuaderno",
         "nombre": "Cuaderno",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "organizacion",
         "resumen": "Tus secciones y carpetas: junta textos, dibujos, mazos y más de tus otros módulos.",
         "descripcion": "Organiza en secciones y carpetas (sin límite) lo que creas en tus otros módulos: textos, artículos, dibujos, mazos, tablas, mapas, álbumes, links, ruletas y calendarios. Crea uno nuevo directo en la carpeta o agrega los que ya tienes; con un clic se abre en su módulo. En Inicio, fija en cada sección lo que más usas. Solo guarda dónde va cada cosa: tus elementos siguen en su módulo.",
@@ -845,15 +845,34 @@
             ]
           }
         ],
-        "comparte": [],
-        "recibe": [],
+        "comparte": [
+          {
+            "clave": "lugares",
+            "texto": "En qué carpeta está cada elemento (para el modo carpeta de cada módulo)"
+          }
+        ],
+        "recibe": [
+          {
+            "tipo": "agregar",
+            "texto": "Meter en una carpeta algo creado en el módulo"
+          },
+          {
+            "tipo": "ver",
+            "texto": "Volver a una carpeta"
+          }
+        ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/cuaderno-1.0.0.nexomod",
-      "sha256": "ba4767a8e75e8f27f48ac843ddf0be65bce53482a7368dd5f61d375dbea80b11",
-      "tamano": 149767,
+      "paquete": "paquetes/cuaderno-1.1.0.nexomod",
+      "sha256": "308504d352236c5152b476f5c06efe6be3beafa59982ca35f3a2ddf7395ee2e7",
+      "tamano": 150111,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-09",
