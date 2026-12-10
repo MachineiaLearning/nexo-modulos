@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 30,
-  "fecha": "2026-12-10T02:38:04.107Z",
+  "secuencia": 31,
+  "fecha": "2026-12-10T17:40:00.313Z",
   "modulos": [
     {
       "ficha": {
@@ -146,14 +146,26 @@
       "ficha": {
         "id": "imagenes",
         "nombre": "Imágenes",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "organizacion",
         "resumen": "Álbumes de fotos con etiquetas, notas y visor en grande.",
         "descripcion": "Guarda tus imágenes en álbumes sin perder calidad (hasta 25 MB cada una). Agrégalas con un botón, pegándolas o arrastrándolas desde el Explorador. Ponles nombre, nota y etiquetas para encontrarlas; ordénalas arrastrándolas, muévelas o cópialas a otro álbum y míralas en grande con zoom. Se sincronizan con tu Drive.",
         "color": "#f783ac",
         "nucleoMinimo": "0.4.0",
         "permisos": [],
-        "aprovecha": [],
+        "aprovecha": [
+          {
+            "con": "cuaderno",
+            "texto": "Saber qué álbumes están en carpetas del Cuaderno (modo carpeta)",
+            "lee": [
+              "lugares"
+            ],
+            "envia": [
+              "agregar",
+              "ver"
+            ]
+          }
+        ],
         "comparte": [
           {
             "clave": "elementos",
@@ -172,11 +184,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/imagenes-1.1.0.nexomod",
-      "sha256": "d46e811b691798a319f3e9fae1c3ac47bb61015c767759d0642eaebc90ae0916",
-      "tamano": 149432,
+      "paquete": "paquetes/imagenes-1.2.0.nexomod",
+      "sha256": "a45f7e6748b20bb592444f03cb9948f3154a5bf53b6694724c2146b916d54b29",
+      "tamano": 151030,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-09",
