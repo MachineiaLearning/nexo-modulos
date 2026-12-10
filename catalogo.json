@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 60,
-  "fecha": "2026-12-10T23:12:54.447Z",
+  "secuencia": 61,
+  "fecha": "2026-12-10T23:53:46.067Z",
   "modulos": [
     {
       "ficha": {
@@ -1465,6 +1465,60 @@
       "paquete": "paquetes/notificaciones-1.0.0.nexomod",
       "sha256": "24edf6053a10b05e4dcbfd6157515afd68ee97707ebfcd29d518abe721b02379",
       "tamano": 150870,
+      "publicado": "2026-12-10",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-10",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "media-center",
+        "nombre": "Media Center",
+        "version": "1.0.0",
+        "categoria": "personal",
+        "resumen": "Tus películas, series, anime, libros, videojuegos y música, con su avance.",
+        "descripcion": "Lleva la cuenta de lo que ves, lees, juegas y escuchas. Cada obra tiene su portada (la pegas, la arrastras o se genera sola), estado, calificación con estrellas, reseña y un link para abrirla. En series y anime escribes cuántos episodios tiene cada temporada y cuánto duran; en la música, la lista de canciones de cada álbum. Arma listas propias, mira tus estadísticas por mes y deja que la Ruleta elija qué ver hoy entre tus pendientes. Lo que terminas y las páginas que lees pueden sumar a tus metas de Objetivos. Se sincroniza con tu Drive.",
+        "color": "#e64980",
+        "nucleoMinimo": "0.8.0",
+        "permisos": [
+          "enlaces"
+        ],
+        "aprovecha": [
+          {
+            "con": "ruleta",
+            "texto": "Elegir al azar qué ver hoy entre tus pendientes",
+            "lee": [],
+            "envia": [
+              "girar"
+            ]
+          },
+          {
+            "con": "objetivos",
+            "texto": "Sumar a tus metas lo que terminas y las páginas que lees",
+            "lee": [
+              "metas"
+            ],
+            "envia": [
+              "sumar"
+            ]
+          }
+        ],
+        "comparte": [],
+        "recibe": [
+          {
+            "tipo": "abrir",
+            "texto": "Abrir una de tus obras"
+          }
+        ],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/media-center-1.0.0.nexomod",
+      "sha256": "bfea926c3892de23da194ce33ee76dd416e52463985676a9339ae879b7edc0ec",
+      "tamano": 155994,
       "publicado": "2026-12-10",
       "versiones": [
         {
