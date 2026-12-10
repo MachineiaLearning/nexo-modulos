@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 57,
-  "fecha": "2026-12-10T23:09:56.677Z",
+  "secuencia": 58,
+  "fecha": "2026-12-10T23:10:39.218Z",
   "modulos": [
     {
       "ficha": {
@@ -1113,7 +1113,7 @@
       "ficha": {
         "id": "habitos",
         "nombre": "Hábitos",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "personal",
         "resumen": "Tus hábitos de mañana, tarde y noche, con rachas, niveles y premios.",
         "descripcion": "Marca tus hábitos del día en tres columnas: mañana, tarde y noche. Pueden ser diarios, de ciertos días, varias veces por semana o cada tantos días; de sí o no, o con cantidad (8 vasos de agua). Ganas puntos al cumplir y los pierdes al fallar: sube de nivel, junta logros y ponte tus propios premios. Anota cómo te fue, marca días pasados y usa días de descanso para no perder tu racha. Con estadísticas, mapa de 20 semanas, deshacer y sincronización con tu Drive. Se conecta con el Calendario y con Objetivos.",
@@ -1137,6 +1137,10 @@
           {
             "clave": "agenda",
             "texto": "Los hábitos que elegiste mostrar en el Calendario"
+          },
+          {
+            "clave": "avisos",
+            "texto": "Tus hábitos de cada día y a qué hora avisarte (para Notificaciones)"
           }
         ],
         "recibe": [
@@ -1151,11 +1155,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/habitos-1.0.0.nexomod",
-      "sha256": "2e800467ec8e5c4d524df72d0ca33eab9f03062eab230a3961f1b4da47cd7cf2",
-      "tamano": 154650,
+      "paquete": "paquetes/habitos-1.1.0.nexomod",
+      "sha256": "fd86408e5a529d105fca729aa1c820486f7e84c2f68a2841fd5f9f6b8bcfa748",
+      "tamano": 154905,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-10",
+          "cambios": "Notificacion"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-10",
