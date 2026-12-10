@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 61,
-  "fecha": "2026-12-10T23:53:46.067Z",
+  "secuencia": 62,
+  "fecha": "2026-12-10T23:54:56.119Z",
   "modulos": [
     {
       "ficha": {
@@ -369,7 +369,7 @@
       "ficha": {
         "id": "ruleta",
         "nombre": "Ruleta",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "organizacion",
         "resumen": "Ruletas con imágenes, subtemas, pesos e historial para decidir al azar.",
         "descripcion": "Crea ruletas para decidir al azar: qué comer, qué estudiar, a qué jugar. Cada opción puede llevar una imagen que llena su rebanada, subtemas sin límite, más o menos probabilidad (×1 a ×10) y ocultarse cuando no la quieras. Quita de la partida lo que ya salió o activa «Sin repetir», mira el historial con cuántas veces salió cada una y disfruta los sonidos al girar. Se sincronizan con tu Drive.",
@@ -387,6 +387,14 @@
               "agregar",
               "ver"
             ]
+          },
+          {
+            "con": "media-center",
+            "texto": "Elegir qué ver hoy entre tus pendientes y abrir lo que salió",
+            "lee": [],
+            "envia": [
+              "abrir"
+            ]
           }
         ],
         "comparte": [
@@ -403,15 +411,24 @@
           {
             "tipo": "crear",
             "texto": "Crear una ruleta nueva"
+          },
+          {
+            "tipo": "girar",
+            "texto": "Crear una ruleta con opciones de otro módulo"
           }
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/ruleta-1.2.0.nexomod",
-      "sha256": "fb49a184865108caeadcc24f29e78c88c557862574be3938b8f791a65f527aca",
-      "tamano": 156790,
+      "paquete": "paquetes/ruleta-1.3.0.nexomod",
+      "sha256": "fd1f4662df8554b279d595cdf6b463baf00ce7825375fb7e2e6ca2fef0df62de",
+      "tamano": 157200,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion media center"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-10",
