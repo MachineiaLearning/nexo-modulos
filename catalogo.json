@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 32,
-  "fecha": "2026-12-10T17:41:28.974Z",
+  "secuencia": 33,
+  "fecha": "2026-12-10T17:41:57.859Z",
   "modulos": [
     {
       "ficha": {
@@ -382,14 +382,26 @@
       "ficha": {
         "id": "mazo",
         "nombre": "Mazo",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "estudio",
         "resumen": "Tarjetas para memorizar con repaso espaciado y para jugar trivia.",
         "descripcion": "Crea mazos de tarjetas y úsalos de dos formas. REPASAR: voltea la tarjeta y califícate (No lo sé, Difícil, Bien, Fácil); cada una vuelve en su día y las que dominas pasan a mensuales. Elige qué días y cada cuántas semanas toca cada mazo, y días propios por categoría. JUGAR: respuesta escrita u opción múltiple con la carta que gira, contrarreloj, puntos y racha, modo examen y pistas. Con imágenes, explicación, estadísticas, importar desde Anki o una lista pegada, y exportar tu mazo. Se sincroniza con tu Drive.",
         "color": "#9a6cff",
         "nucleoMinimo": "0.6.0",
         "permisos": [],
-        "aprovecha": [],
+        "aprovecha": [
+          {
+            "con": "cuaderno",
+            "texto": "Saber qué mazos están en carpetas del Cuaderno (modo carpeta)",
+            "lee": [
+              "lugares"
+            ],
+            "envia": [
+              "agregar",
+              "ver"
+            ]
+          }
+        ],
         "comparte": [
           {
             "clave": "elementos",
@@ -408,11 +420,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/mazo-1.1.0.nexomod",
-      "sha256": "47779a691af5c5730a6456ea4b711dfd83ac6dea4659d7f0fe6ca7da32df2061",
-      "tamano": 165103,
+      "paquete": "paquetes/mazo-1.2.0.nexomod",
+      "sha256": "df9bf826ce12007e2b7d486f5c147dae40eb3367f5ba6ccde97c61c970a31449",
+      "tamano": 166626,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-09",
