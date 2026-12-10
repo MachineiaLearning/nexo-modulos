@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 35,
-  "fecha": "2026-12-10T17:42:52.177Z",
+  "secuencia": 36,
+  "fecha": "2026-12-10T17:43:33.324Z",
   "modulos": [
     {
       "ficha": {
@@ -352,14 +352,26 @@
       "ficha": {
         "id": "ruleta",
         "nombre": "Ruleta",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "organizacion",
         "resumen": "Ruletas con imágenes, subtemas, pesos e historial para decidir al azar.",
         "descripcion": "Crea ruletas para decidir al azar: qué comer, qué estudiar, a qué jugar. Cada opción puede llevar una imagen que llena su rebanada, subtemas sin límite, más o menos probabilidad (×1 a ×10) y ocultarse cuando no la quieras. Quita de la partida lo que ya salió o activa «Sin repetir», mira el historial con cuántas veces salió cada una y disfruta los sonidos al girar. Se sincronizan con tu Drive.",
         "color": "#f783ac",
         "nucleoMinimo": "0.4.0",
         "permisos": [],
-        "aprovecha": [],
+        "aprovecha": [
+          {
+            "con": "cuaderno",
+            "texto": "Saber qué ruletas están en carpetas del Cuaderno (modo carpeta)",
+            "lee": [
+              "lugares"
+            ],
+            "envia": [
+              "agregar",
+              "ver"
+            ]
+          }
+        ],
         "comparte": [
           {
             "clave": "elementos",
@@ -378,11 +390,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/ruleta-1.1.0.nexomod",
-      "sha256": "0240049ec2ed7ee1b64a5beaada39209f29492868e201dad2133e8bcd31180a1",
-      "tamano": 155201,
+      "paquete": "paquetes/ruleta-1.2.0.nexomod",
+      "sha256": "fb49a184865108caeadcc24f29e78c88c557862574be3938b8f791a65f527aca",
+      "tamano": 156790,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-09",
