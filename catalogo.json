@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 40,
-  "fecha": "2026-12-10T17:50:28.859Z",
+  "secuencia": 41,
+  "fecha": "2026-12-10T17:50:48.464Z",
   "modulos": [
     {
       "ficha": {
@@ -636,7 +636,7 @@
       "ficha": {
         "id": "articulos",
         "nombre": "Artículos",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "estudio",
         "resumen": "Tu base de conocimiento: artículos en Markdown enlazados con [[ ]], carpetas, etiquetas y mapa de enlaces.",
         "descripcion": "Escribe en Markdown y míralo con formato mientras escribes. Enlaza artículos con [[Título]], mira quién menciona a cada uno y cuáles se parecen, y recórrelos en el mapa de enlaces. Organiza en carpetas con subcarpetas y #etiquetas, salta por el índice de cada artículo y empieza desde plantillas. Pega imágenes dentro del texto (cada una puede tener su ficha: personaje, lugar u objeto, con relaciones y menciones con @), adjunta documentos (PDF, Word, Excel…) que se abren con su programa y links web. Guarda versiones anteriores que puedes restaurar. Se sincroniza con tu Drive.",
@@ -646,7 +646,19 @@
           "enlaces",
           "abrir-documentos"
         ],
-        "aprovecha": [],
+        "aprovecha": [
+          {
+            "con": "cuaderno",
+            "texto": "Saber qué artículos están en carpetas del Cuaderno (modo carpeta)",
+            "lee": [
+              "lugares"
+            ],
+            "envia": [
+              "agregar",
+              "ver"
+            ]
+          }
+        ],
         "comparte": [
           {
             "clave": "elementos",
@@ -665,11 +677,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/articulos-1.2.0.nexomod",
-      "sha256": "2050ee41b5904efb614732ec8dc793da918ae3da976a5241f9cde4df10833490",
-      "tamano": 347759,
+      "paquete": "paquetes/articulos-1.3.0.nexomod",
+      "sha256": "552bb9e8f5507a24412fc9d57f18c2f2f94559025194b5a4a910c37b11fbf13b",
+      "tamano": 349518,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-09",
