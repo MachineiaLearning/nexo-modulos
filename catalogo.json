@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 45,
-  "fecha": "2026-12-10T20:23:46.314Z",
+  "secuencia": 46,
+  "fecha": "2026-12-10T20:45:55.074Z",
   "modulos": [
     {
       "ficha": {
@@ -990,6 +990,60 @@
       "paquete": "paquetes/objetivos-1.0.0.nexomod",
       "sha256": "cef506944114054b8f9aa5fac8526cdaae38120ba509bd564cfd38074fbb1a72",
       "tamano": 154052,
+      "publicado": "2026-12-10",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-10",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "habitos",
+        "nombre": "Hábitos",
+        "version": "1.0.0",
+        "categoria": "personal",
+        "resumen": "Tus hábitos de mañana, tarde y noche, con rachas, niveles y premios.",
+        "descripcion": "Marca tus hábitos del día en tres columnas: mañana, tarde y noche. Pueden ser diarios, de ciertos días, varias veces por semana o cada tantos días; de sí o no, o con cantidad (8 vasos de agua). Ganas puntos al cumplir y los pierdes al fallar: sube de nivel, junta logros y ponte tus propios premios. Anota cómo te fue, marca días pasados y usa días de descanso para no perder tu racha. Con estadísticas, mapa de 20 semanas, deshacer y sincronización con tu Drive. Se conecta con el Calendario y con Objetivos.",
+        "color": "#12b886",
+        "nucleoMinimo": "0.4.0",
+        "permisos": [],
+        "aprovecha": [
+          {
+            "con": "objetivos",
+            "texto": "Que cumplir un hábito sume a una de tus metas que se repiten",
+            "lee": [
+              "metas"
+            ],
+            "envia": [
+              "sumar",
+              "abrir"
+            ]
+          }
+        ],
+        "comparte": [
+          {
+            "clave": "agenda",
+            "texto": "Los hábitos que elegiste mostrar en el Calendario"
+          }
+        ],
+        "recibe": [
+          {
+            "tipo": "marcar",
+            "texto": "Marcar un hábito como hecho o pendiente"
+          },
+          {
+            "tipo": "abrir",
+            "texto": "Abrir uno de tus hábitos"
+          }
+        ],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/habitos-1.0.0.nexomod",
+      "sha256": "2e800467ec8e5c4d524df72d0ca33eab9f03062eab230a3961f1b4da47cd7cf2",
+      "tamano": 154650,
       "publicado": "2026-12-10",
       "versiones": [
         {
