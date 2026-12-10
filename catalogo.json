@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 52,
-  "fecha": "2026-12-10T21:52:38.001Z",
+  "secuencia": 53,
+  "fecha": "2026-12-10T21:53:10.944Z",
   "modulos": [
     {
       "ficha": {
@@ -578,7 +578,7 @@
       "ficha": {
         "id": "calendario",
         "nombre": "Calendario",
-        "version": "1.4.0",
+        "version": "1.5.0",
         "categoria": "organizacion",
         "resumen": "Planea tu semana, marca lo que sí hiciste y mira tus totales de sueño y actividad.",
         "descripcion": "Acomoda tus actividades en la semana arrastrando, con actividades que se repiten (lun, mié, vie…) y varios calendarios (Escuela, Trabajo…) que puedes ver juntos. Marca cada actividad como hecha o no hecha y mira los totales de la semana o del mes: sueño promedio, horas hechas contra planeadas, % cumplido y horas por actividad. Vista de mes, copiar la semana anterior y sincronización con tu Drive.",
@@ -600,6 +600,17 @@
           {
             "con": "objetivos",
             "texto": "Ver tus tareas y fechas límite de Objetivos, y marcarlas como hechas",
+            "lee": [
+              "agenda"
+            ],
+            "envia": [
+              "marcar",
+              "abrir"
+            ]
+          },
+          {
+            "con": "proyectos",
+            "texto": "Ver las fechas de tus proyectos y sus tareas, y marcarlas como hechas",
             "lee": [
               "agenda"
             ],
@@ -642,11 +653,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/calendario-1.4.0.nexomod",
-      "sha256": "c36a299c703c17359d259fc7929e8e627c640c8db1e2ad6ba1a5638336e15876",
-      "tamano": 157478,
+      "paquete": "paquetes/calendario-1.5.0.nexomod",
+      "sha256": "45444695cd365f90db976efe456ac42aad5817863a359d27b7d051b10cabebe6",
+      "tamano": 157552,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.5.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion proyecto"
+        },
         {
           "version": "1.4.0",
           "fecha": "2026-12-10",
