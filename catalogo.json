@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 34,
-  "fecha": "2026-12-10T17:42:24.854Z",
+  "secuencia": 35,
+  "fecha": "2026-12-10T17:42:52.177Z",
   "modulos": [
     {
       "ficha": {
@@ -463,7 +463,7 @@
       "ficha": {
         "id": "mindmap",
         "nombre": "MindMap",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "estudio",
         "resumen": "Mapas de ideas con ramas, imágenes, iconos y modo presentación.",
         "descripcion": "Organiza tus ideas en mapas: idea central, ramas de colores, ideas sueltas conectadas como referencia y líneas extra con texto. Cada idea puede llevar icono, imagen, categoría, descripción, notas y links. Ordénalo a los lados, a la derecha o hacia abajo, y elige su estilo: Neón, Orgánico o Tarjetas. Busca dentro del mapa, preséntalo rama por rama y expórtalo como PNG, SVG o esquema Markdown (que también puedes importar). Con atajos de teclado para trabajar rápido. Se sincroniza con tu Drive.",
@@ -472,7 +472,19 @@
         "permisos": [
           "enlaces"
         ],
-        "aprovecha": [],
+        "aprovecha": [
+          {
+            "con": "cuaderno",
+            "texto": "Saber qué mapas están en carpetas del Cuaderno (modo carpeta)",
+            "lee": [
+              "lugares"
+            ],
+            "envia": [
+              "agregar",
+              "ver"
+            ]
+          }
+        ],
         "comparte": [
           {
             "clave": "elementos",
@@ -491,11 +503,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/mindmap-1.1.0.nexomod",
-      "sha256": "5fb04f547f5359be51c79cf62e496de7be03dd38d2a1d67e2a456bc5a7581dc6",
-      "tamano": 163575,
+      "paquete": "paquetes/mindmap-1.2.0.nexomod",
+      "sha256": "54589ef99f92bb7d9c8cf8648892a49efeada1915466c5b509c88a35f53861d8",
+      "tamano": 165266,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-09",
