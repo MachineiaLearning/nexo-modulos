@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 66,
-  "fecha": "2026-12-11T00:47:11.682Z",
+  "secuencia": 67,
+  "fecha": "2026-12-11T00:47:45.199Z",
   "modulos": [
     {
       "ficha": {
@@ -609,7 +609,7 @@
       "ficha": {
         "id": "calendario",
         "nombre": "Calendario",
-        "version": "1.6.0",
+        "version": "1.7.0",
         "categoria": "organizacion",
         "resumen": "Planea tu semana, marca lo que sí hiciste y mira tus totales de sueño y actividad.",
         "descripcion": "Acomoda tus actividades en la semana arrastrando, con actividades que se repiten (lun, mié, vie…) y varios calendarios (Escuela, Trabajo…) que puedes ver juntos. Marca cada actividad como hecha o no hecha y mira los totales de la semana o del mes: sueño promedio, horas hechas contra planeadas, % cumplido y horas por actividad. Vista de mes, copiar la semana anterior y sincronización con tu Drive.",
@@ -660,6 +660,16 @@
               "agregar",
               "ver"
             ]
+          },
+          {
+            "con": "rendimiento",
+            "texto": "Ver en cada día tus rutinas y lo que ya entrenaste",
+            "lee": [
+              "agenda"
+            ],
+            "envia": [
+              "abrir"
+            ]
           }
         ],
         "comparte": [
@@ -692,11 +702,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/calendario-1.6.0.nexomod",
-      "sha256": "7d0cfc9e5574cb19de768fa7307fb54e4e7e7dbaecf0e55c7dcab9205c140646",
-      "tamano": 157906,
+      "paquete": "paquetes/calendario-1.7.0.nexomod",
+      "sha256": "77ef7031f1dce5e50ceb9c1788f9f57b044c6a9e63cf5b0086f64bbc494e7dc4",
+      "tamano": 158009,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.7.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion Rutina"
+        },
         {
           "version": "1.6.0",
           "fecha": "2026-12-10",
