@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 69,
-  "fecha": "2026-12-11T00:48:38.208Z",
+  "secuencia": 70,
+  "fecha": "2026-12-11T01:10:41.646Z",
   "modulos": [
     {
       "ficha": {
@@ -1656,6 +1656,37 @@
       "paquete": "paquetes/rendimiento-1.0.0.nexomod",
       "sha256": "b60058bd2f57ebded682d248364a4816504ad9944f546888313982a7c856a03f",
       "tamano": 164022,
+      "publicado": "2026-12-10",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-10",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "boveda",
+        "nombre": "Bóveda",
+        "version": "1.0.0",
+        "categoria": "personal",
+        "resumen": "Tus contraseñas, tarjetas, notas y archivos privados, cifrados con una contraseña maestra.",
+        "descripcion": "Guarda contraseñas, tarjetas, identidades, notas privadas, archivos e imágenes. Todo se cifra en tu PC (AES-256) y solo se abre con tu contraseña maestra o tu clave de recuperación: se sincroniza con tu Drive ya cifrado, así que ni Google puede leerlo. Te dice qué contraseñas son débiles, repetidas o muy viejas, y te genera otras con el largo y los caracteres que elijas. Se bloquea sola y lo que copias se borra a los 30 segundos. Máximo 25 MB por archivo.",
+        "color": "#4dabf7",
+        "nucleoMinimo": "0.10.0",
+        "permisos": [
+          "portapapeles",
+          "enlaces"
+        ],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/boveda-1.0.0.nexomod",
+      "sha256": "4c71a938f2086631607e024017af96082d5eb344246551875696d29485f3a1fe",
+      "tamano": 675647,
       "publicado": "2026-12-10",
       "versiones": [
         {
