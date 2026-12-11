@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 67,
-  "fecha": "2026-12-11T00:47:45.199Z",
+  "secuencia": 68,
+  "fecha": "2026-12-11T00:48:12.962Z",
   "modulos": [
     {
       "ficha": {
@@ -1424,7 +1424,7 @@
       "ficha": {
         "id": "notificaciones",
         "nombre": "Notificaciones",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "organizacion",
         "resumen": "Te avisa a tiempo: tus actividades, hábitos, tareas, pagos, repasos y recordatorios.",
         "descripcion": "Junta en un solo lugar lo que tienes que hacer hoy en tus otros módulos y te avisa en Windows, aunque Nexo esté cerrado (se queda junto al reloj). Mira tu día por horas, con una raya en la hora actual, y a un lado lo pendiente sin hora. Recibe un resumen cada mañana, un aviso minutos antes de tus actividades y a la hora de tus hábitos. Crea tus propios recordatorios, márcalos como hechos o posponlos desde el mismo aviso, y pon un horario de «No molestar». Con una campana arriba en todo Nexo, historial y sincronización con tu Drive.",
@@ -1498,17 +1498,33 @@
             "envia": [
               "abrir"
             ]
+          },
+          {
+            "con": "rendimiento",
+            "texto": "Recordarte tu rutina del día y tus suplementos",
+            "lee": [
+              "avisos"
+            ],
+            "envia": [
+              "marcar",
+              "abrir"
+            ]
           }
         ],
         "comparte": [],
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/notificaciones-1.0.0.nexomod",
-      "sha256": "24edf6053a10b05e4dcbfd6157515afd68ee97707ebfcd29d518abe721b02379",
-      "tamano": 150870,
+      "paquete": "paquetes/notificaciones-1.1.0.nexomod",
+      "sha256": "fa7ab7068b3600227d5f1784f03cf64005ee38fa5d2126cb8937a24c208d758d",
+      "tamano": 151038,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-10",
+          "cambios": "Conexion Rutina"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-10",
