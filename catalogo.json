@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 65,
-  "fecha": "2026-12-11T00:13:44.626Z",
+  "secuencia": 66,
+  "fecha": "2026-12-11T00:47:11.682Z",
   "modulos": [
     {
       "ficha": {
@@ -1553,6 +1553,75 @@
           "fecha": "2026-12-10",
           "cambios": "Fixed"
         },
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-10",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "rendimiento",
+        "nombre": "Rendimiento y rutinas",
+        "version": "1.0.0",
+        "categoria": "personal",
+        "resumen": "Tus rutinas de pesas y boxeo, tus récords, qué músculos están listos, tu cuerpo y tus suplementos.",
+        "descripcion": "Arma tus rutinas de pesas y boxeo (con semanas A y B si quieres), anota tus entrenamientos a partir de lo que levantaste la vez pasada y mira tus récords. Un dibujo del cuerpo te dice qué músculos están listos y cuáles siguen cansados. Cada mes apunta tu peso, tus medidas y fotos para comparar, y lleva la cuenta de tus suplementos. Se ve en el Calendario, te avisa con Notificaciones, suma a tus metas de Objetivos y marca tus Hábitos. Se sincroniza con tu Drive.",
+        "color": "#fa5252",
+        "nucleoMinimo": "0.8.0",
+        "permisos": [
+          "enlaces"
+        ],
+        "aprovecha": [
+          {
+            "con": "objetivos",
+            "texto": "Sumar a tus metas cada entrenamiento o sus minutos",
+            "lee": [
+              "metas"
+            ],
+            "envia": [
+              "sumar"
+            ]
+          },
+          {
+            "con": "habitos",
+            "texto": "Marcar un hábito el día que entrenes",
+            "lee": [
+              "avisos"
+            ],
+            "envia": [
+              "marcar"
+            ]
+          }
+        ],
+        "comparte": [
+          {
+            "clave": "agenda",
+            "texto": "Tus rutinas y entrenamientos (para el Calendario)"
+          },
+          {
+            "clave": "avisos",
+            "texto": "Tus rutinas y suplementos (para Notificaciones)"
+          }
+        ],
+        "recibe": [
+          {
+            "tipo": "abrir",
+            "texto": "Abrir un día de entrenamiento"
+          },
+          {
+            "tipo": "marcar",
+            "texto": "Marcar un suplemento como tomado"
+          }
+        ],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/rendimiento-1.0.0.nexomod",
+      "sha256": "b60058bd2f57ebded682d248364a4816504ad9944f546888313982a7c856a03f",
+      "tamano": 164022,
+      "publicado": "2026-12-10",
+      "versiones": [
         {
           "version": "1.0.0",
           "fecha": "2026-12-10",
