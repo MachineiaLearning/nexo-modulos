@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 70,
-  "fecha": "2026-12-11T01:10:41.646Z",
+  "secuencia": 71,
+  "fecha": "2026-12-14T23:07:02.368Z",
   "modulos": [
     {
       "ficha": {
@@ -1692,6 +1692,125 @@
         {
           "version": "1.0.0",
           "fecha": "2026-12-10",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "dashboard",
+        "nombre": "Dashboard",
+        "version": "1.0.0",
+        "categoria": "organizacion",
+        "resumen": "Tu día y tus avances de un vistazo: lo de hoy, tus cifras clave y una gráfica de lo que haces.",
+        "descripcion": "Junta en una sola pantalla lo de hoy de tus módulos (márcalo ahí mismo), tus cifras clave y un cuadro por módulo: el avance de tus objetivos y proyectos, tus rachas de hábitos, el dinero del mes, tu semana de entreno y lo que estás viendo o leyendo. Una gráfica te muestra lo que hiciste cada día de la semana o del mes. Acomoda, oculta y agranda los cuadros a tu gusto; tocar algo abre su módulo.",
+        "color": "#748ffc",
+        "nucleoMinimo": "0.8.0",
+        "permisos": [],
+        "aprovecha": [
+          {
+            "con": "habitos",
+            "texto": "Tu resumen y lo de hoy, y marcar tus hábitos",
+            "lee": [
+              "tablero",
+              "avisos"
+            ],
+            "envia": [
+              "marcar",
+              "abrir"
+            ]
+          },
+          {
+            "con": "objetivos",
+            "texto": "Tu avance y tus tareas de hoy, y marcarlas",
+            "lee": [
+              "tablero",
+              "agenda"
+            ],
+            "envia": [
+              "marcar",
+              "abrir"
+            ]
+          },
+          {
+            "con": "proyectos",
+            "texto": "El avance de tus proyectos y sus tareas de hoy",
+            "lee": [
+              "tablero",
+              "agenda"
+            ],
+            "envia": [
+              "marcar",
+              "abrir"
+            ]
+          },
+          {
+            "con": "finanzas",
+            "texto": "Tu dinero del mes y tus próximos pagos",
+            "lee": [
+              "tablero",
+              "avisos"
+            ],
+            "envia": [
+              "abrir"
+            ]
+          },
+          {
+            "con": "rendimiento",
+            "texto": "Tu semana de entreno y la rutina de hoy",
+            "lee": [
+              "tablero",
+              "avisos"
+            ],
+            "envia": [
+              "marcar",
+              "abrir"
+            ]
+          },
+          {
+            "con": "media-center",
+            "texto": "Lo que estás viendo, leyendo o jugando",
+            "lee": [
+              "tablero"
+            ],
+            "envia": [
+              "abrir"
+            ]
+          },
+          {
+            "con": "calendario",
+            "texto": "Tus actividades de hoy, y marcarlas",
+            "lee": [
+              "avisos"
+            ],
+            "envia": [
+              "marcar",
+              "abrir"
+            ]
+          },
+          {
+            "con": "mazo",
+            "texto": "Tus repasos de hoy",
+            "lee": [
+              "avisos"
+            ],
+            "envia": [
+              "abrir"
+            ]
+          }
+        ],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/dashboard-1.0.0.nexomod",
+      "sha256": "debf45a63390b13460b096d2c6a1f753b8cc138841c2906d60d2c9d0d89a6abf",
+      "tamano": 149231,
+      "publicado": "2026-12-14",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-14",
           "cambios": "Version 1"
         }
       ]
