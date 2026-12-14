@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 73,
-  "fecha": "2026-12-14T23:07:59.014Z",
+  "secuencia": 74,
+  "fecha": "2026-12-14T23:08:13.005Z",
   "modulos": [
     {
       "ficha": {
@@ -1306,7 +1306,7 @@
       "ficha": {
         "id": "proyectos",
         "nombre": "Proyectos",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "organizacion",
         "resumen": "Tableros con columnas para tus proyectos: tareas, pasos, archivos, tiempo y avance.",
         "descripcion": "Organiza cada proyecto en un tablero: arrastra sus tareas entre columnas y mira cuánto llevas. Cada tarea tiene pasos, notas, comentarios, imágenes y archivos, etiquetas de color, fecha límite, hora para trabajarla y cronómetro. Marca qué tarea espera a otra. Míralo como tablero, lista, calendario o historial, y lo próximo de todos tus proyectos junto. Con plantillas (videojuego, escuela, programa, video o las tuyas), deshacer y sincronización con tu Drive. Se conecta con el Calendario, Objetivos, Documentos, Artículos y el Cuaderno.",
@@ -1368,6 +1368,10 @@
           {
             "clave": "avances",
             "texto": "Cuánto llevan los proyectos que tienen un objetivo (para Objetivos)"
+          },
+          {
+            "clave": "tablero",
+            "texto": "Tu resumen (para el Dashboard)"
           }
         ],
         "recibe": [
@@ -1386,11 +1390,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/proyectos-1.0.0.nexomod",
-      "sha256": "9b7bb9e8105223010788a867ca6d1e6f0d21a6d4cbd34f4b762e4f6844746515",
-      "tamano": 160839,
+      "paquete": "paquetes/proyectos-1.1.0.nexomod",
+      "sha256": "cc1e0389d6dbc67e2a2d5752c0edb9ce080b9390c0c187d8fc5e9703e9646ed7",
+      "tamano": 161197,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-14",
+          "cambios": "dashboard"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-10",
