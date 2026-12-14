@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 76,
-  "fecha": "2026-12-14T23:08:49.269Z",
+  "secuencia": 77,
+  "fecha": "2026-12-14T23:09:05.972Z",
   "modulos": [
     {
       "ficha": {
@@ -1646,7 +1646,7 @@
       "ficha": {
         "id": "rendimiento",
         "nombre": "Rendimiento y rutinas",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "personal",
         "resumen": "Tus rutinas de pesas y boxeo, tus récords, qué músculos están listos, tu cuerpo y tus suplementos.",
         "descripcion": "Arma tus rutinas de pesas y boxeo (con semanas A y B si quieres), anota tus entrenamientos a partir de lo que levantaste la vez pasada y mira tus récords. Un dibujo del cuerpo te dice qué músculos están listos y cuáles siguen cansados. Cada mes apunta tu peso, tus medidas y fotos para comparar, y lleva la cuenta de tus suplementos. Se ve en el Calendario, te avisa con Notificaciones, suma a tus metas de Objetivos y marca tus Hábitos. Se sincroniza con tu Drive.",
@@ -1685,6 +1685,10 @@
           {
             "clave": "avisos",
             "texto": "Tus rutinas y suplementos (para Notificaciones)"
+          },
+          {
+            "clave": "tablero",
+            "texto": "Tu resumen (para el Dashboard)"
           }
         ],
         "recibe": [
@@ -1699,11 +1703,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/rendimiento-1.0.0.nexomod",
-      "sha256": "b60058bd2f57ebded682d248364a4816504ad9944f546888313982a7c856a03f",
-      "tamano": 164022,
+      "paquete": "paquetes/rendimiento-1.1.0.nexomod",
+      "sha256": "496f0b9f3bb2553dcec2727a5f615e9da3776f5d5ae0a35b2184f621a70263de",
+      "tamano": 164220,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-14",
+          "cambios": "dashboard"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-10",
