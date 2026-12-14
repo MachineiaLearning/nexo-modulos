@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 74,
-  "fecha": "2026-12-14T23:08:13.005Z",
+  "secuencia": 75,
+  "fecha": "2026-12-14T23:08:30.845Z",
   "modulos": [
     {
       "ficha": {
@@ -1411,7 +1411,7 @@
       "ficha": {
         "id": "finanzas",
         "nombre": "Finanzas",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "organizacion",
         "resumen": "Tu dinero claro: cuentas, tarjetas, apartados, presupuestos, pagos fijos y préstamos.",
         "descripcion": "Lleva tu efectivo, tus cuentas y tus tarjetas en un solo lugar y mira siempre cuánto tienes de verdad disponible. Aparta dinero para pagar una tarjeta o para una meta sin que salga de su cuenta. Con las tarjetas de crédito ves cuánto debes, cuándo se paga y cuánto te falta, con compras a meses. Anota gastos e ingresos con su recibo, pon presupuestos por categoría, lleva tus suscripciones (se anotan solas), tu sueldo y tus pagos fijos, y lo que te deben o debes. Con un resumen en gráficas, deshacer y sincronización con tu Drive. No se conecta con ningún banco.",
@@ -1425,6 +1425,10 @@
           {
             "clave": "avisos",
             "texto": "Tus próximos pagos e ingresos (para Notificaciones)"
+          },
+          {
+            "clave": "tablero",
+            "texto": "Tu resumen (para el Dashboard)"
           }
         ],
         "recibe": [
@@ -1435,11 +1439,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/finanzas-1.1.0.nexomod",
-      "sha256": "0f5e891889a807c209873dfb5b1934a7aed288aef394a4842b1cfa3a21441260",
-      "tamano": 161941,
+      "paquete": "paquetes/finanzas-1.2.0.nexomod",
+      "sha256": "9a42db83d357672cf75836211b87fddb9a837c9edbe2a8222182dbf30d5734f8",
+      "tamano": 162280,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-14",
+          "cambios": "dashboard"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-10",
