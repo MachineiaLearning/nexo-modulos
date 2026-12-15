@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 79,
-  "fecha": "2026-12-15T00:38:43.853Z",
+  "secuencia": 80,
+  "fecha": "2026-12-15T00:39:57.217Z",
   "modulos": [
     {
       "ficha": {
@@ -1874,10 +1874,10 @@
       "ficha": {
         "id": "project-hub",
         "nombre": "Project Hub",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "categoria": "creacion",
         "resumen": "Tus proyectos de programación y tus snippets y prompts: ejecútalos, ábrelos en VS Code y copia tu código en un clic.",
-        "descripcion": "Registra tus proyectos (o importa una carpeta con muchos) y Nexo adivina con qué comando se ejecutan: npm, Python, .NET, Android y más. ▶ Ejecutar abre cada uno en su propia ventana de consola; también lo abres en VS Code, en el Explorador o su página en tu navegador. Ordénalos en carpetas, con favoritos y los abiertos hace poco. Guarda snippets de código con colores y prompts por secciones con {{variables}}, con carpetas, etiquetas y lenguajes; cada proyecto muestra los suyos. Tus snippets se sincronizan con tu Drive; la lista de proyectos se queda en cada PC.",
+        "descripcion": "Registra tus proyectos (o importa una carpeta con muchos) y Nexo adivina con qué comando se ejecutan: npm, Python, .NET, Android y más. ▶ Ejecutar lo corre en segundo plano (sin ventanas negras) y ves lo que escribe en «Ver registro»; también lo abres en VS Code, en el Explorador o su página en tu navegador. Ordénalos en carpetas, con favoritos y los abiertos hace poco. Guarda snippets de código con colores y prompts por secciones con {{variables}}, con carpetas, etiquetas y lenguajes; cada proyecto muestra los suyos. Tus snippets se sincronizan con tu Drive; la lista de proyectos se queda en cada PC.",
         "color": "#36d6bd",
         "nucleoMinimo": "0.11.0",
         "permisos": [
@@ -1890,11 +1890,16 @@
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/project-hub-1.0.0.nexomod",
-      "sha256": "eaec894be21fecb891f5397530e91ea53784b10db73637228f4b2df148330368",
-      "tamano": 159612,
+      "paquete": "paquetes/project-hub-1.1.0.nexomod",
+      "sha256": "7351a398307bf5117f784d2fa3edd5463714db0782bda7c95f8d30ed828fb544",
+      "tamano": 160474,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "1.1.0",
+          "fecha": "2026-12-14",
+          "cambios": "Fixed"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-14",
