@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 78,
-  "fecha": "2026-12-14T23:35:36.491Z",
+  "secuencia": 79,
+  "fecha": "2026-12-15T00:38:43.853Z",
   "modulos": [
     {
       "ficha": {
@@ -1899,6 +1899,36 @@
           "version": "1.0.0",
           "fecha": "2026-12-14",
           "cambios": "version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "mods",
+        "nombre": "Mod Manager",
+        "version": "1.0.0",
+        "categoria": "personal",
+        "resumen": "Los mods de tus instancias de CurseForge (Minecraft): actívalos, desactívalos y revisa qué choca con qué.",
+        "descripcion": "Agrega tus instancias de CurseForge y Nexo lee cada mod: su logo, versión y lo que necesita. Activa o desactiva mods con un clic (CurseForge se entera). Si CurseForge está abierto, el cambio queda pendiente y se aplica solo al cerrarlo. La pestaña Problemas te dice qué mod falta, cuál está repetido, cuál es de otra versión de Minecraft o de otro loader y qué mods conocidos no deben ir juntos (Sodium y OptiFine, por ejemplo). Exporta tu lista o compárala con la de un amigo. Todo se queda en esta PC.",
+        "color": "#5fd38a",
+        "nucleoMinimo": "0.12.0",
+        "permisos": [
+          "mods"
+        ],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/mods-1.0.0.nexomod",
+      "sha256": "a411fc7777715b9ca8eeb423048bec6d6d2dfac841005c7dd7bee2694e6be43a",
+      "tamano": 156402,
+      "publicado": "2026-12-14",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-14",
+          "cambios": "Version 1"
         }
       ]
     }
