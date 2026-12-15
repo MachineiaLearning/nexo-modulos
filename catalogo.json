@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 80,
-  "fecha": "2026-12-15T00:39:57.217Z",
+  "secuencia": 81,
+  "fecha": "2026-12-15T05:29:46.074Z",
   "modulos": [
     {
       "ficha": {
@@ -1928,6 +1928,36 @@
       "paquete": "paquetes/mods-1.0.0.nexomod",
       "sha256": "a411fc7777715b9ca8eeb423048bec6d6d2dfac841005c7dd7bee2694e6be43a",
       "tamano": 156402,
+      "publicado": "2026-12-14",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-14",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "creator-studio",
+        "nombre": "Creator Studio",
+        "version": "1.0.0",
+        "categoria": "creacion",
+        "resumen": "De la idea al video publicado: ideas, producción, títulos y tu calendario, en un estudio tipo app de edición.",
+        "descripcion": "Organiza tus videos de YouTube (normales y Shorts), directos de Twitch y Reels de Instagram de principio a fin. Anota ideas con categorías, etiquetas, enlaces e imágenes, apruébalas y conviértelas en video. Cada video tiene su espacio: etapas (idea, guion, grabación, edición, publicado), checklist automático según la plataforma, lista de tomas, horas por etapa, varios títulos y recortes derivados (Shorts o Reels que salen de un video largo). En Inicio ves lo que está en producción, lo pendiente, la actividad y una línea de tiempo del mes donde arrastras cada video para cambiar su fecha. Se sincroniza con tu Drive.",
+        "color": "#ff8a3d",
+        "nucleoMinimo": "0.12.0",
+        "permisos": [
+          "enlaces"
+        ],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/creator-studio-1.0.0.nexomod",
+      "sha256": "caa4410e43b41c759df958a228f5e7bb4d0e327b5ff870c8a5886e87d9e5d85b",
+      "tamano": 155977,
       "publicado": "2026-12-14",
       "versiones": [
         {
