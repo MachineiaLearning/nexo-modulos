@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 82,
-  "fecha": "2026-12-15T06:17:46.840Z",
+  "secuencia": 83,
+  "fecha": "2026-12-15T06:45:11.069Z",
   "modulos": [
     {
       "ficha": {
@@ -1941,12 +1941,12 @@
       "ficha": {
         "id": "creator-studio",
         "nombre": "Creator Studio",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "creacion",
         "resumen": "De la idea al video publicado: ideas, producción, títulos y tu calendario, en un estudio tipo app de edición.",
-        "descripcion": "Organiza tus videos de YouTube (normales y Shorts), directos de Twitch y Reels de Instagram de principio a fin. Anota ideas con categorías, etiquetas, enlaces e imágenes, apruébalas y conviértelas en video. Cada video tiene su espacio: etapas (idea, guion, grabación, edición, publicado), checklist automático según la plataforma, lista de tomas, horas por etapa, varios títulos y recortes derivados (Shorts o Reels que salen de un video largo). En Inicio ves lo que está en producción, lo pendiente, la actividad y una línea de tiempo del mes donde arrastras cada video para cambiar su fecha. Nuevo: el GUION por escenas (capítulos con su minuto, notas internas, notas de edición, comentarios, versiones, plantillas, duración estimada, teleprompter y exportar a PDF o TXT) y el KIT DE PUBLICACIÓN (descripción con capítulos y tus redes, etiquetas, todo listo para copiar). Nuevo: MEDIOS, la biblioteca de tus archivos (videos, música, imágenes, fuentes) SIN copiarlos: carpetas vigiladas que se ponen al día solas, repetidos, favoritos, etiquetas, visor, licencias y créditos que llegan solos al kit, y el archivo del proyecto de tu editor a un clic. Se sincroniza con tu Drive (Medios se queda en cada PC).",
+        "descripcion": "Organiza tus videos de YouTube (normales y Shorts), directos de Twitch y Reels de Instagram de principio a fin. Anota ideas con categorías, etiquetas, enlaces e imágenes, apruébalas y conviértelas en video. Cada video tiene su espacio: etapas (idea, guion, grabación, edición, publicado), checklist automático según la plataforma, lista de tomas, horas por etapa, varios títulos y recortes derivados (Shorts o Reels que salen de un video largo). En Inicio ves lo que está en producción, lo pendiente, la actividad y una línea de tiempo del mes donde arrastras cada video para cambiar su fecha. Nuevo: el GUION por escenas (capítulos con su minuto, notas internas, notas de edición, comentarios, versiones, plantillas, duración estimada, teleprompter y exportar a PDF o TXT) y el KIT DE PUBLICACIÓN (descripción con capítulos y tus redes, etiquetas, todo listo para copiar). Nuevo: MEDIOS, la biblioteca de tus archivos (videos, música, imágenes, fuentes) SIN copiarlos: carpetas vigiladas que se ponen al día solas, repetidos, favoritos, etiquetas, visor, licencias y créditos que llegan solos al kit, y el archivo del proyecto de tu editor a un clic. Nuevo: MINIATURAS por versiones (agregar archivo, Ctrl+V, soltar o desde Medios), revisión de tamaño y peso para YouTube, comentarios, comparar todas o A contra B y verla chiquita como en el celular. Se sincroniza con tu Drive (Medios se queda en cada PC).",
         "color": "#ff8a3d",
-        "nucleoMinimo": "0.14.0",
+        "nucleoMinimo": "0.15.0",
         "permisos": [
           "enlaces",
           "portapapeles",
@@ -1957,11 +1957,16 @@
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/creator-studio-1.2.0.nexomod",
-      "sha256": "312e07a821bee96af99780194b986a54c60c7366ad22524c176b8db99beb0160",
-      "tamano": 235550,
+      "paquete": "paquetes/creator-studio-1.3.0.nexomod",
+      "sha256": "ba0ff0bd6750a521866f291d586019d2562991a4fe33815edf91d4f8c6c33d02",
+      "tamano": 239506,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-15",
+          "cambios": "Complementos +"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-15",
