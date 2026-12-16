@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 86,
-  "fecha": "2026-12-16T01:47:58.505Z",
+  "secuencia": 87,
+  "fecha": "2026-12-16T04:36:52.143Z",
   "modulos": [
     {
       "ficha": {
@@ -2015,6 +2015,34 @@
           "version": "1.6.0",
           "fecha": "2026-12-15",
           "cambios": "Complemento"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "predecessor-manager",
+        "nombre": "Predecessor Manager",
+        "version": "1.0.0",
+        "categoria": "juegos",
+        "resumen": "Objetos de Predecessor en español con iconos y filtros; próximamente: tus builds, sus estadísticas y una ventanita para jugar.",
+        "descripcion": "Todo lo de Predecessor en un lugar. Ya está: los 142 objetos completos (tier 3) y los 48 emblemas con su icono, nombre en español y en inglés, estadísticas, efectos traducidos y receta. Filtra como en el juego: marca varias estadísticas (ej. daño físico + salud) y solo salen los que tienen todas; filtra por clase o busca en español o inglés. Próximamente: creador de builds, estadísticas del héroe con tu build al nivel que elijas y recomendaciones, explicaciones de lo confuso (omnivampirismo, tenacidad, si dos antisanaciones se suman) y una ventanita para tener tu build a un lado mientras juegas. Datos de la comunidad omeda.city; iconos del juego Predecessor (Omeda Studios).",
+        "color": "#22d3ee",
+        "nucleoMinimo": "0.16.0",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/predecessor-manager-1.0.0.nexomod",
+      "sha256": "a455d49d79f2c17a67a93cfa1025219478abaaca4eb5411b6fc17043c8f57c72",
+      "tamano": 5181874,
+      "publicado": "2026-12-15",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-15",
+          "cambios": "Version 1"
         }
       ]
     }
