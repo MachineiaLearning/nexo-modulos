@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 87,
-  "fecha": "2026-12-16T04:36:52.143Z",
+  "secuencia": 88,
+  "fecha": "2026-12-16T06:11:46.051Z",
   "modulos": [
     {
       "ficha": {
@@ -2022,10 +2022,10 @@
       "ficha": {
         "id": "predecessor-manager",
         "nombre": "Predecessor Manager",
-        "version": "1.0.0",
+        "version": "1.4.0",
         "categoria": "juegos",
-        "resumen": "Objetos de Predecessor en español con iconos y filtros; próximamente: tus builds, sus estadísticas y una ventanita para jugar.",
-        "descripcion": "Todo lo de Predecessor en un lugar. Ya está: los 142 objetos completos (tier 3) y los 48 emblemas con su icono, nombre en español y en inglés, estadísticas, efectos traducidos y receta. Filtra como en el juego: marca varias estadísticas (ej. daño físico + salud) y solo salen los que tienen todas; filtra por clase o busca en español o inglés. Próximamente: creador de builds, estadísticas del héroe con tu build al nivel que elijas y recomendaciones, explicaciones de lo confuso (omnivampirismo, tenacidad, si dos antisanaciones se suman) y una ventanita para tener tu build a un lado mientras juegas. Datos de la comunidad omeda.city; iconos del juego Predecessor (Omeda Studios).",
+        "resumen": "Builds de Predecessor con estadísticas, avisos, habilidades traducidas, builds populares, una ventanita para jugar y todos los objetos en español.",
+        "descripcion": "Todo lo de Predecessor en un lugar. BUILDS: elige tu héroe por su retrato y arma builds con 1 emblema y 6 objetos tier 3 en orden de compra; cada objeto muestra sus piezas (icono, nombre y precio) para ir comprando por partes. Ponles nombre, rol (Carry, Mid, Offlane, Jungla, Apoyo), notas y marca tu favorita. Mientras juegas, marca lo que ya compraste y empieza de cero con «Nueva partida». OBJETOS: los 142 objetos tier 3 y los 48 emblemas con su icono, nombre en español y en inglés, estadísticas, efectos traducidos y receta; filtra marcando varias estadísticas (ej. daño físico + salud) o por clase, o busca en español o inglés. ESTADÍSTICAS: junto a cada build ves las del héroe al nivel que elijas (1–18) y cuánto suma la build (ej. vida 2992 → 3992), vida efectiva y daño que bloquea tu armadura (aprox.), y puedes comparar con otra build. POPULARES: las 3 builds más votadas de cada héroe en omeda.city, para verlas o copiarlas a las tuyas. AYUDA: las 6 habilidades de cada héroe (Pasiva, LMB, RMB, Q, E, R) traducidas, con enfriamiento y costo; avisos en la build cuando dos objetos no se suman (ej. dos antisanaciones), hay uno repetido o no encaja con el héroe, y consejos si a la build le falta algo (antisanación, armadura física o mágica); y un «?» en cada estadística que explica qué hace. VENTANITA: con «🗗 Ventanita» abres una columna angosta con tu build para ponerla a la orilla del juego: marca lo que compras (se ve también en la ventana grande), pasa el mouse sobre un objeto para ver sus piezas y precio, cambia de héroe o build con «▾», ponla encima de todo con 📌 y ajusta su transparencia; recuerda su lugar y tamaño (necesita Nexo 0.17.0). Tus builds se sincronizan con tu Drive. Datos de la comunidad omeda.city; imágenes del juego Predecessor (Omeda Studios).",
         "color": "#22d3ee",
         "nucleoMinimo": "0.16.0",
         "permisos": [],
@@ -2034,11 +2034,16 @@
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/predecessor-manager-1.0.0.nexomod",
-      "sha256": "a455d49d79f2c17a67a93cfa1025219478abaaca4eb5411b6fc17043c8f57c72",
-      "tamano": 5181874,
+      "paquete": "paquetes/predecessor-manager-1.4.0.nexomod",
+      "sha256": "0a98a6714ce323b7de612725a3beb0e02964307c7812f55c627afaeae85b046c",
+      "tamano": 8172712,
       "publicado": "2026-12-15",
       "versiones": [
+        {
+          "version": "1.4.0",
+          "fecha": "2026-12-16",
+          "cambios": "Complementos"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-15",
