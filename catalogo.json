@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 85,
-  "fecha": "2026-12-15T18:55:01.133Z",
+  "secuencia": 86,
+  "fecha": "2026-12-16T01:47:58.505Z",
   "modulos": [
     {
       "ficha": {
@@ -1987,6 +1987,34 @@
           "version": "1.0.0",
           "fecha": "2026-12-14",
           "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "strategy-academy",
+        "nombre": "Strategy Academy",
+        "version": "1.6.0",
+        "categoria": "juegos",
+        "resumen": "Enciclopedia estratégica de juegos de estrategia: civilizaciones, estilos de juego y tus notas, con Age of Empires II ya cargado.",
+        "descripcion": "Estudia y domina tus juegos de estrategia en tiempo real. Viene con las 56 civilizaciones de Age of Empires II ya cargadas (bonificaciones, unidades y tecnologías únicas, bono de equipo; datos de la comunidad aoe2techtree, licencia MIT) y puedes corregir o completar todo: región, estilos de juego (agresivo, defensivo, económico, caballería, arquería, infantería, naval, flexible), dificultad, edificios especiales, fortalezas, debilidades, notas y tu propia imagen. Lo tuyo se guarda aparte: siempre puedes volver al original. Nuevo: UNIDADES por tipo con sus números (vida, ataque, armaduras, alcance, costo…), la frase «Fuerte vs. / Débil vs.» del juego, mejoras de herrería (ninguna, hasta Feudal, hasta Castillos, todas o una por una; solo las que tiene la civilización) y un enfrentamiento rápido calculado: golpes y segundos de cada una, quién gana uno contra uno y quién gana por el mismo costo. Todo editable. Agrega otros juegos (AoE IV, StarCraft II…) y llénalos a mano. Próximamente: árbol tecnológico, estrategias y build orders, guía de counters, constructor de ejército y seguimiento de tus partidas. Se sincroniza con tu Drive.",
+        "color": "#c79a2b",
+        "nucleoMinimo": "0.16.0",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/strategy-academy-1.6.0.nexomod",
+      "sha256": "fe32ca5854cc76faf67e11dc0ca1bae66f373a0b6ccde2ed218284557d3346fa",
+      "tamano": 244803,
+      "publicado": "2026-12-15",
+      "versiones": [
+        {
+          "version": "1.6.0",
+          "fecha": "2026-12-15",
+          "cambios": "Complemento"
         }
       ]
     }
