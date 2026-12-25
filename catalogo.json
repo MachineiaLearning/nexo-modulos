@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 116,
-  "fecha": "2026-12-25T03:23:41.170Z",
+  "secuencia": 117,
+  "fecha": "2026-12-25T03:23:58.407Z",
   "modulos": [
     {
       "ficha": {
@@ -1308,7 +1308,7 @@
       "ficha": {
         "id": "proyectos",
         "nombre": "Proyectos",
-        "version": "1.1.0",
+        "version": "1.1.1",
         "categoria": "organizacion",
         "resumen": "Tableros con columnas para tus proyectos: tareas, pasos, archivos, tiempo y avance.",
         "descripcion": "Organiza cada proyecto en un tablero: arrastra sus tareas entre columnas y mira cuánto llevas. Cada tarea tiene pasos, notas, comentarios, imágenes y archivos, etiquetas de color, fecha límite, hora para trabajarla y cronómetro. Marca qué tarea espera a otra. Míralo como tablero, lista, calendario o historial, y lo próximo de todos tus proyectos junto. Con plantillas (videojuego, escuela, programa, video o las tuyas), deshacer y sincronización con tu Drive. Se conecta con el Calendario, Objetivos, Documentos, Artículos y el Cuaderno.",
@@ -1388,15 +1388,24 @@
           {
             "tipo": "marcar",
             "texto": "Marcar una tarea como terminada o pendiente"
+          },
+          {
+            "tipo": "tarea",
+            "texto": "Agregar una tarea a un proyecto"
           }
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/proyectos-1.1.0.nexomod",
-      "sha256": "cc1e0389d6dbc67e2a2d5752c0edb9ce080b9390c0c187d8fc5e9703e9646ed7",
-      "tamano": 161197,
+      "paquete": "paquetes/proyectos-1.1.1.nexomod",
+      "sha256": "d48d42e6eb3b40e28aa517a8a173a470ec20105a84b008f588fce8f8f4afafe4",
+      "tamano": 165766,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.1.1",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-14",
