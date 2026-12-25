@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 100,
-  "fecha": "2026-12-25T03:21:09.226Z",
+  "secuencia": 101,
+  "fecha": "2026-12-25T03:21:20.160Z",
   "modulos": [
     {
       "ficha": {
@@ -1732,7 +1732,7 @@
       "ficha": {
         "id": "dashboard",
         "nombre": "Dashboard",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "categoria": "organizacion",
         "resumen": "Tu día y tus avances de un vistazo: lo de hoy, tus cifras clave y una gráfica de lo que haces.",
         "descripcion": "Junta en una sola pantalla lo de hoy de tus módulos (márcalo ahí mismo), tus cifras clave y un cuadro por módulo: el avance de tus objetivos y proyectos, tus rachas de hábitos, el dinero del mes, tu semana de entreno y lo que estás viendo o leyendo. Una gráfica te muestra lo que hiciste cada día de la semana o del mes. Acomoda, oculta y agranda los cuadros a tu gusto; tocar algo abre su módulo.",
@@ -1835,11 +1835,16 @@
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/dashboard-1.0.0.nexomod",
-      "sha256": "debf45a63390b13460b096d2c6a1f753b8cc138841c2906d60d2c9d0d89a6abf",
-      "tamano": 149231,
+      "paquete": "paquetes/dashboard-1.0.1.nexomod",
+      "sha256": "a01f1abe19d588cddad1a2036ee2e3e16ad3e339603e9bc45585a9b801055e03",
+      "tamano": 155772,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "1.0.1",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-14",
