@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 122,
-  "fecha": "2026-12-25T03:28:29.287Z",
+  "secuencia": 123,
+  "fecha": "2026-12-25T03:28:38.007Z",
   "modulos": [
     {
       "ficha": {
@@ -2275,6 +2275,35 @@
       "paquete": "paquetes/temas-1.0.0.nexomod",
       "sha256": "1e8047f211287e8bd565bfc3aef60949bb65d41bf6726f3ed1e9462329e69596",
       "tamano": 231335,
+      "publicado": "2026-12-24",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-24",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "visual-dna",
+        "nombre": "Visual DNA",
+        "version": "1.0.0",
+        "categoria": "creacion",
+        "resumen": "Saca la paleta, el contraste, la composición y las formas de tus imágenes.",
+        "descripcion": "Un complemento de Imágenes: mira de qué está hecha una foto. Su paleta con el porcentaje de cada color (para copiarla en HEX, RGB o CSS), qué colores se leen bien juntos, sus luces y sombras, dónde cae lo que más llama la atención y sus formas dominantes. En grande, todo se dibuja encima de la imagen. Compara fotos y álbumes, encuentra las parecidas, dice qué estilo tiene un álbum y busca por color. También guarda una lámina de estilo en PNG o la paleta en JSON. Se calcula en tu PC, sin internet ni inteligencia artificial: la composición y las formas son aproximadas.",
+        "color": "#e08ac4",
+        "nucleoMinimo": "1.0.2",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "complemento.js",
+        "complementoDe": "imagenes"
+      },
+      "paquete": "paquetes/visual-dna-1.0.0.nexomod",
+      "sha256": "25056a5b7ac50c312871fed751a79a216a873e7163452d8db7db4127e991dfac",
+      "tamano": 20909,
       "publicado": "2026-12-24",
       "versiones": [
         {
