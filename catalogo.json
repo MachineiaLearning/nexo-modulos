@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 104,
-  "fecha": "2026-12-25T03:21:59.865Z",
+  "secuencia": 105,
+  "fecha": "2026-12-25T03:22:10.166Z",
   "modulos": [
     {
       "ficha": {
@@ -1388,10 +1388,10 @@
       "ficha": {
         "id": "finanzas",
         "nombre": "Finanzas",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "organizacion",
         "resumen": "Tu dinero claro: cuentas, tarjetas, apartados, presupuestos, pagos fijos y préstamos.",
-        "descripcion": "Lleva tu efectivo, tus cuentas y tus tarjetas en un solo lugar y mira siempre cuánto tienes de verdad disponible. Aparta dinero para pagar una tarjeta o para una meta sin que salga de su cuenta. Con las tarjetas de crédito ves cuánto debes, cuándo se paga y cuánto te falta, con compras a meses. Anota gastos e ingresos con su recibo, pon presupuestos por categoría, lleva tus suscripciones (se anotan solas), tu sueldo y tus pagos fijos, y lo que te deben o debes. Con un resumen en gráficas, deshacer y sincronización con tu Drive. No se conecta con ningún banco.",
+        "descripcion": "Lleva tu efectivo, tus cuentas y tus tarjetas en un solo lugar y mira siempre cuánto puedes gastar de verdad, ya sin lo apartado ni lo que vas a pagar pronto. Aparta dinero para pagar una tarjeta o para una meta sin que salga de su cuenta. Con las tarjetas de crédito ves cuánto debes, cuándo se paga y cuánto te falta, con compras a meses. Anota gastos e ingresos con su recibo, pon presupuestos por categoría, lleva tus suscripciones (se anotan solas), tu sueldo y tus pagos fijos, y lo que te deben o debes. Con un resumen en gráficas, deshacer y sincronización con tu Drive. No se conecta con ningún banco.",
         "color": "#5fd38a",
         "nucleoMinimo": "0.8.0",
         "permisos": [
@@ -1412,15 +1412,24 @@
           {
             "tipo": "abrir",
             "texto": "Abrir uno de tus pagos"
+          },
+          {
+            "tipo": "gasto",
+            "texto": "Anotar un gasto"
           }
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/finanzas-1.2.0.nexomod",
-      "sha256": "9a42db83d357672cf75836211b87fddb9a837c9edbe2a8222182dbf30d5734f8",
-      "tamano": 162280,
+      "paquete": "paquetes/finanzas-1.3.0.nexomod",
+      "sha256": "c591b2b2357e90f22eaae241321ab2a30130796a5edc5b33b3114209584513c5",
+      "tamano": 168164,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-14",
