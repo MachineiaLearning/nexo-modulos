@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 120,
-  "fecha": "2026-12-25T03:28:12.631Z",
+  "secuencia": 121,
+  "fecha": "2026-12-25T03:28:20.630Z",
   "modulos": [
     {
       "ficha": {
@@ -2246,6 +2246,36 @@
           "version": "1.2.0",
           "fecha": "2026-12-24",
           "cambios": "New Features"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "temas",
+        "nombre": "Temas con imagen",
+        "version": "1.0.0",
+        "categoria": "personal",
+        "resumen": "Convierte cualquier imagen en un tema para todo Nexo.",
+        "descripcion": "Elige una imagen de tu PC y Nexo toma sus colores para armar un tema completo: fondo, paneles, botones y letras, en Nexo y en tus módulos. Ajusta si es claro u oscuro, el color principal, qué tan oscuro es el fondo, qué tan transparentes son los paneles y qué parte de la imagen se ve. Las letras siempre quedan legibles. Tus temas salen en Ajustes › Tema. Trae dos escenas de ejemplo. Tus imágenes no se publican: solo se guardan en tu PC y, si iniciaste sesión, en tu Drive.",
+        "color": "#e8a23d",
+        "nucleoMinimo": "1.0.2",
+        "permisos": [
+          "temas"
+        ],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/temas-1.0.0.nexomod",
+      "sha256": "1e8047f211287e8bd565bfc3aef60949bb65d41bf6726f3ed1e9462329e69596",
+      "tamano": 231335,
+      "publicado": "2026-12-24",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-24",
+          "cambios": "Version 1"
         }
       ]
     }
