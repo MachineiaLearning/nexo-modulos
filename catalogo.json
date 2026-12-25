@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 94,
-  "fecha": "2026-12-25T03:19:55.582Z",
+  "secuencia": 95,
+  "fecha": "2026-12-25T03:20:06.450Z",
   "modulos": [
     {
       "ficha": {
@@ -226,7 +226,7 @@
       "ficha": {
         "id": "tabla",
         "nombre": "Tabla",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "organizacion",
         "resumen": "Tablas con fusionar, colores, ordenar, filtrar y totales.",
         "descripcion": "Crea tablas cuyas casillas crecen con lo que escribes. Fusiona casillas, ponles color, negrita, alineado, listas e incluso una imagen chica. Ordena y filtra las filas sin perder tu orden, saca totales por columna (suma, promedio, mínimo…), deshaz cualquier cambio con Ctrl+Z y copia o pega casillas desde Excel o Google Sheets. Se sincronizan con tu Drive.",
@@ -250,6 +250,10 @@
           {
             "clave": "elementos",
             "texto": "La lista de tus tablas (para el Cuaderno)"
+          },
+          {
+            "clave": "contenido",
+            "texto": "Lo que dicen tus tablas (para hacer gráficas en Data Canvas)"
           }
         ],
         "recibe": [
@@ -264,11 +268,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/tabla-1.2.0.nexomod",
-      "sha256": "fe7ba5e96595bf2a8085e95ce39054c071c8f4fcbf192112afd615a1241564e1",
-      "tamano": 158894,
+      "paquete": "paquetes/tabla-1.3.0.nexomod",
+      "sha256": "b963e1876ca4b017675fa1b5169f8995455ce2c8fa8037d909de2a3a97d42775",
+      "tamano": 163348,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-10",
