@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 118,
-  "fecha": "2026-12-25T03:24:07.697Z",
+  "secuencia": 119,
+  "fecha": "2026-12-25T03:28:01.043Z",
   "modulos": [
     {
       "ficha": {
@@ -309,7 +309,7 @@
       "ficha": {
         "id": "ruleta",
         "nombre": "Ruleta",
-        "version": "1.3.1",
+        "version": "1.4.0",
         "categoria": "organizacion",
         "resumen": "Ruletas con imágenes, subtemas, pesos e historial para decidir al azar.",
         "descripcion": "Crea ruletas para decidir al azar: qué comer, qué estudiar, a qué jugar. Cada opción puede llevar una imagen que llena su rebanada, subtemas sin límite, más o menos probabilidad (×1 a ×10) y ocultarse cuando no la quieras. Quita de la partida lo que ya salió o activa «Sin repetir», mira el historial con cuántas veces salió cada una y disfruta los sonidos al girar. Se sincronizan con tu Drive.",
@@ -359,11 +359,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/ruleta-1.3.1.nexomod",
-      "sha256": "f3541abf9ef8c81b1b9a41910e02c7095b19c5e3678f87d56e8b5fb7fbbb95f7",
-      "tamano": 157336,
+      "paquete": "paquetes/ruleta-1.4.0.nexomod",
+      "sha256": "1522e374b67fc768079011fd785822533b5280c3b0210aff37f3cb791c1bbdf4",
+      "tamano": 163049,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.4.0",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.3.1",
           "fecha": "2026-12-10",
