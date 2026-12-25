@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 106,
-  "fecha": "2026-12-25T03:22:18.003Z",
+  "secuencia": 107,
+  "fecha": "2026-12-25T03:22:26.251Z",
   "modulos": [
     {
       "ficha": {
@@ -153,7 +153,7 @@
       "ficha": {
         "id": "links",
         "nombre": "Links",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "categoria": "organizacion",
         "resumen": "Guarda tus links en colecciones, ordenados por tipo y con su vista previa.",
         "descripcion": "Pega un link y Links trae solo su título, su descripción y su imagen (puedes cambiarlos). Organízalos en colecciones y por tipos de color (Video, Artículo, Curso…), márcalos como favoritos, escríbeles una nota y acomódalos arrastrándolos. Si pegas uno que ya guardaste, te avisa dónde está. Un clic lo abre en tu navegador. Todo se sincroniza con tu Drive.",
@@ -195,11 +195,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/links-1.2.0.nexomod",
-      "sha256": "8de42e79b9b49ba0d719a8d3e6ea2c5f7e35ec699275ddbf345045aa1ed5656b",
-      "tamano": 154231,
+      "paquete": "paquetes/links-1.2.1.nexomod",
+      "sha256": "b567c7475493a70c56d24028f22831a7380a4e40d59d7f927ead8a2e841c2e2a",
+      "tamano": 158949,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.2.1",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-10",
