@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 101,
-  "fecha": "2026-12-25T03:21:20.160Z",
+  "secuencia": 102,
+  "fecha": "2026-12-25T03:21:35.045Z",
   "modulos": [
     {
       "ficha": {
@@ -2039,6 +2039,53 @@
         {
           "version": "1.0.0",
           "fecha": "2026-12-15",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "data-canvas",
+        "nombre": "Data Canvas",
+        "version": "1.0.0",
+        "categoria": "creacion",
+        "resumen": "Haz láminas con tus datos: gráficas, diagramas, formas e imágenes.",
+        "descripcion": "Trae tus datos de un archivo de Excel o CSV, de tu módulo Tabla, pegados o escritos ahí mismo. Marca las columnas que quieres ver y te sugiere cómo: columnas, barras, línea, área, dona, puntos, un número grande o una tabla, con para qué sirve cada una. Si cambias una casilla, la gráfica cambia al momento. Luego acomoda todo en una lámina: mueve y cambia de tamaño cada cosa con guías que la alinean, escribe textos, resalta lo importante, une formas con flechas, pon iconos y fotos, y cambia los colores de toda la hoja de un toque. Escribe una lista y se vuelve un diagrama: pasos, ciclo, pirámide, árbol, línea de tiempo o comparación. Empieza en blanco o con una plantilla, y guarda las tuyas. Preséntala en pantalla completa: al pasar el mouse se leen los números y con un clic se acerca una gráfica. Guárdala como imagen PNG, PDF o SVG. Todo se hace en tu PC, sin internet.",
+        "color": "#ff8f6b",
+        "nucleoMinimo": "1.0.2",
+        "permisos": [
+          "portapapeles"
+        ],
+        "aprovecha": [
+          {
+            "con": "tabla",
+            "texto": "Traer los datos de tus tablas",
+            "lee": [
+              "contenido"
+            ],
+            "envia": []
+          },
+          {
+            "con": "imagenes",
+            "texto": "Poner tus fotos en una lámina",
+            "lee": [
+              "fotos"
+            ],
+            "envia": []
+          }
+        ],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/data-canvas-1.0.0.nexomod",
+      "sha256": "252f4e282222b4c6f69c51f3ddbb9895cf75057e7592cf33d604508d65870e03",
+      "tamano": 339967,
+      "publicado": "2026-12-24",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-24",
           "cambios": "Version 1"
         }
       ]
