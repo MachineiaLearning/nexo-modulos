@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 115,
-  "fecha": "2026-12-25T03:23:33.204Z",
+  "secuencia": 116,
+  "fecha": "2026-12-25T03:23:41.170Z",
   "modulos": [
     {
       "ficha": {
@@ -1915,10 +1915,10 @@
       "ficha": {
         "id": "project-hub",
         "nombre": "Project Hub",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "creacion",
         "resumen": "Tus proyectos de programación y tus snippets y prompts: ejecútalos, ábrelos en VS Code y copia tu código en un clic.",
-        "descripcion": "Registra tus proyectos (o importa una carpeta con muchos) y Nexo adivina con qué comando se ejecutan: npm, Python, .NET, Android y más. ▶ Ejecutar lo corre en segundo plano (sin ventanas negras) y ves lo que escribe en «Ver registro»; también lo abres en VS Code, en el Explorador o su página en tu navegador. Ordénalos en carpetas, con favoritos y los abiertos hace poco. Guarda snippets de código con colores y prompts por secciones con {{variables}}, con carpetas, etiquetas y lenguajes; cada proyecto muestra los suyos. Tus snippets se sincronizan con tu Drive; la lista de proyectos se queda en cada PC.",
+        "descripcion": "Registra tus proyectos (o importa una carpeta con muchos) y Nexo adivina con qué comando se ejecutan: npm, Python, .NET, Android y más. ▶ Ejecutar lo corre en segundo plano (sin ventanas negras) y ves lo que escribe en «Ver registro»; también lo abres en VS Code, en el Explorador o su página en tu navegador. Ordénalos en carpetas, con favoritos y los abiertos hace poco. Guarda snippets de código con colores y prompts por secciones con {{variables}}, con carpetas, etiquetas y lenguajes; cada proyecto muestra los suyos. También recibe el Python de tus algoritmos de Logic Foundry. Tus snippets se sincronizan con tu Drive; la lista de proyectos se queda en cada PC.",
         "color": "#36d6bd",
         "nucleoMinimo": "0.11.0",
         "permisos": [
@@ -1928,14 +1928,24 @@
         ],
         "aprovecha": [],
         "comparte": [],
-        "recibe": [],
+        "recibe": [
+          {
+            "tipo": "snippet",
+            "texto": "Guardar código como snippet"
+          }
+        ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/project-hub-1.1.0.nexomod",
-      "sha256": "7351a398307bf5117f784d2fa3edd5463714db0782bda7c95f8d30ed828fb544",
-      "tamano": 160474,
+      "paquete": "paquetes/project-hub-1.2.0.nexomod",
+      "sha256": "9038ea4b9d7402a393b9db564f2f8b683cd24cf9098064efb19b4db636b3cb5b",
+      "tamano": 164747,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-14",
