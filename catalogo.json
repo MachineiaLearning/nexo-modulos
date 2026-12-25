@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 95,
-  "fecha": "2026-12-25T03:20:06.450Z",
+  "secuencia": 96,
+  "fecha": "2026-12-25T03:20:14.906Z",
   "modulos": [
     {
       "ficha": {
@@ -693,7 +693,7 @@
       "ficha": {
         "id": "articulos",
         "nombre": "Artículos",
-        "version": "1.3.0",
+        "version": "1.5.0",
         "categoria": "estudio",
         "resumen": "Tu base de conocimiento: artículos en Markdown enlazados con [[ ]], carpetas, etiquetas y mapa de enlaces.",
         "descripcion": "Escribe en Markdown y míralo con formato mientras escribes. Enlaza artículos con [[Título]], mira quién menciona a cada uno y cuáles se parecen, y recórrelos en el mapa de enlaces. Organiza en carpetas con subcarpetas y #etiquetas, salta por el índice de cada artículo y empieza desde plantillas. Pega imágenes dentro del texto (cada una puede tener su ficha: personaje, lugar u objeto, con relaciones y menciones con @), adjunta documentos (PDF, Word, Excel…) que se abren con su programa y links web. Guarda versiones anteriores que puedes restaurar. Se sincroniza con tu Drive.",
@@ -714,6 +714,14 @@
               "agregar",
               "ver"
             ]
+          },
+          {
+            "con": "mods",
+            "texto": "Mandar un artículo a la historia de tu server de Minecraft",
+            "lee": [],
+            "envia": [
+              "relato"
+            ]
           }
         ],
         "comparte": [
@@ -730,15 +738,24 @@
           {
             "tipo": "crear",
             "texto": "Crear un artículo nuevo"
+          },
+          {
+            "tipo": "guardar",
+            "texto": "Guardar un texto como artículo nuevo"
           }
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/articulos-1.3.0.nexomod",
-      "sha256": "552bb9e8f5507a24412fc9d57f18c2f2f94559025194b5a4a910c37b11fbf13b",
-      "tamano": 349518,
+      "paquete": "paquetes/articulos-1.5.0.nexomod",
+      "sha256": "535ba2b4243680c0b96d901c24e1b88c0a61547424d78c1e60066a534e39df73",
+      "tamano": 359983,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.5.0",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.3.0",
           "fecha": "2026-12-10",
