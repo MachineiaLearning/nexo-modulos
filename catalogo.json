@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 103,
-  "fecha": "2026-12-25T03:21:50.317Z",
+  "secuencia": 104,
+  "fecha": "2026-12-25T03:21:59.865Z",
   "modulos": [
     {
       "ficha": {
@@ -1222,7 +1222,7 @@
       "ficha": {
         "id": "documentos",
         "nombre": "Documentos",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "categoria": "organizacion",
         "resumen": "Tus PDF, Word, PowerPoint y más: ordenados, con vista previa y búsqueda dentro del texto.",
         "descripcion": "Guarda copias de tus documentos (PDF, Word, Excel, PowerPoint, OpenDocument y texto) en carpetas y subcarpetas, y míralos como tarjetas con su primera página. Lee los PDF dentro de Nexo o abre cualquiera en su programa. Busca por nombre o por lo que dicen adentro: te lleva a la página. Con favoritos, etiquetas, notas y sincronización con tu Drive. Se conecta con el Cuaderno. Máximo 25 MB por documento.",
@@ -1262,11 +1262,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/documentos-1.0.0.nexomod",
-      "sha256": "b7b61c860290e9b07f57efb0533b131a030afc40c4290e71c1a037a3359ded01",
-      "tamano": 675538,
+      "paquete": "paquetes/documentos-1.0.1.nexomod",
+      "sha256": "44a95d080af7ec60a61463d30f9795ab1edcdade13fdd6e4eab26610a8262cba",
+      "tamano": 679680,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.0.1",
+          "fecha": "2026-12-24",
+          "cambios": "New Features"
+        },
         {
           "version": "1.0.0",
           "fecha": "2026-12-10",
