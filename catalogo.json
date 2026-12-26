@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 127,
-  "fecha": "2026-12-25T05:30:59.456Z",
+  "secuencia": 128,
+  "fecha": "2026-12-26T01:51:54.036Z",
   "modulos": [
     {
       "ficha": {
@@ -2243,6 +2243,34 @@
         {
           "version": "1.0.0",
           "fecha": "2026-12-24",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "language-architect",
+        "nombre": "Language Architect",
+        "version": "1.0.0",
+        "categoria": "creacion",
+        "resumen": "Inventa un idioma: sus letras, sonidos, palabras y gramática.",
+        "descripcion": "Diseña idiomas ficticios para tus historias, juegos o mundos. Las letras se generan con una semilla: el mismo código da siempre las mismas, y puedes cambiar el estilo, el grosor o pedir otra forma para una sola. Elige qué sonidos existen, inventa palabras o fórmalas con otras, y decide el orden de la frase y sus terminaciones. Escribe una frase sencilla en español y mírala en tu idioma al momento, con el significado de cada parte; si falta una palabra, la creas ahí mismo. Todo queda en un códice: un libro con su historia, su alfabeto, su gramática y un diccionario con una ficha por palabra. También puedes oírlo con la voz de Windows, dibujar tus letras a mano y sacar todo: el libro en PDF, el diccionario para Excel y tus letras como una fuente para escribir en Word. Puedes tener varios idiomas y nada necesita internet.",
+        "color": "#6fd3ff",
+        "nucleoMinimo": "0.13.0",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/language-architect-1.0.0.nexomod",
+      "sha256": "8f5ac59ff9560b9fa8a346af2a53d2c87561cf64c685e6d0f8c1d32b2830d2df",
+      "tamano": 182076,
+      "publicado": "2026-12-25",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-25",
           "cambios": "Version 1"
         }
       ]
