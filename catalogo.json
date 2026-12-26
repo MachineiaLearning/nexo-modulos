@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 133,
-  "fecha": "2026-12-26T05:36:30.382Z",
+  "secuencia": 134,
+  "fecha": "2026-12-26T05:36:36.793Z",
   "modulos": [
     {
       "ficha": {
@@ -729,7 +729,7 @@
       "ficha": {
         "id": "articulos",
         "nombre": "Artículos",
-        "version": "1.6.0",
+        "version": "1.7.0",
         "categoria": "estudio",
         "resumen": "Tu base de conocimiento: artículos en Markdown enlazados con [[ ]], carpetas, etiquetas y mapa de enlaces.",
         "descripcion": "Escribe en Markdown y míralo con formato mientras escribes. Enlaza artículos con [[Título]], mira quién menciona a cada uno y cuáles se parecen, y recórrelos en el mapa de enlaces. Organiza en carpetas con subcarpetas y #etiquetas, salta por el índice de cada artículo y empieza desde plantillas. Pega imágenes dentro del texto (cada una puede tener su ficha: personaje, lugar u objeto, con relaciones y menciones con @), adjunta documentos (PDF, Word, Excel…) que se abren con su programa y links web. Pon tablas que se ven con sus columnas. Guarda versiones anteriores que puedes restaurar. Se sincroniza con tu Drive.",
@@ -737,7 +737,8 @@
         "nucleoMinimo": "0.7.0",
         "permisos": [
           "enlaces",
-          "abrir-documentos"
+          "abrir-documentos",
+          "portapapeles"
         ],
         "aprovecha": [
           {
@@ -794,11 +795,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/articulos-1.6.0.nexomod",
-      "sha256": "5f46f46aa0d531de6555a54177301c6b99a893e0a1977bcd85b8f09081c7161b",
-      "tamano": 361960,
+      "paquete": "paquetes/articulos-1.7.0.nexomod",
+      "sha256": "56f24859d0d64e78bc9eda555cd6a0667cf4b06675cba807ec956e275a67942a",
+      "tamano": 364271,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.7.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.6.0",
           "fecha": "2026-12-25",
