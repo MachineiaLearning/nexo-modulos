@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 142,
-  "fecha": "2026-12-26T05:39:08.209Z",
+  "secuencia": 143,
+  "fecha": "2026-12-26T05:39:17.808Z",
   "modulos": [
     {
       "ficha": {
@@ -2083,7 +2083,7 @@
       "ficha": {
         "id": "mods",
         "nombre": "Server Manager",
-        "version": "2.7.0",
+        "version": "2.8.0",
         "categoria": "juegos",
         "resumen": "Tus mods de CurseForge y el equipo de tu server de Minecraft: la misma lista de mods, las misiones, los eventos, los datos del server y su Discord.",
         "descripcion": "Entra al equipo de tu server con una clave (o créalo) y todos ven lo mismo: la dirección, la versión, las reglas, el Discord, la era en la que van y la lista de mods, comparada con la tuya para saber qué te falta. El paisaje cambia con cada era, de Bronce a Netherite. En el tablón de Misiones pones las del equipo (con su prioridad, su fase y una imagen) o las tuyas, que solo tú ves. En Eventos está lo que viene, con su fecha, sus recompensas y quién ganó cada lugar, en cartelera o en calendario; cualquiera puede proponer uno con los mods que usaría. La Galería junta las estructuras del server con su dificultad, ideas para tu reino (del equipo o solo tuyas) y propuestas de mods, shaders y texturas con los FPS que da cada uno. En Eras los admins bloquean un material en cada era (el diamante, por ejemplo) y Nexo bloquea solo todo lo que lo usa en su receta, también en cadena, leyendo las recetas de tus mods; cualquier objeto se puede activar a mano. El Mapa enseña el mundo del server (la imagen que exporta Xaero’s World Map) con un estandarte en cada zona: al tocarlo ves su mapa, sus fotos y sus coordenadas. Agrega tus instancias de CurseForge y Nexo lee cada mod: su logo, versión y lo que necesita. Activa o desactiva mods con un clic (CurseForge se entera). Si CurseForge está abierto, el cambio queda pendiente y se aplica solo al cerrarlo. La pestaña Problemas te dice qué mod falta, cuál está repetido, cuál es de otra versión de Minecraft o de otro loader y qué mods conocidos no deben ir juntos (Sodium y OptiFine, por ejemplo). Cada mod trae su categoría (Optimización, Decoración, Armas, Armaduras, Criaturas, Estructuras…): fíltralos por ella, cámbiala o crea las tuyas. Exporta tu lista o compárala con la de un amigo. Tus mods se quedan en esta PC; al equipo solo va lo que tú compartes. Módulo de fans, gratuito: no es un producto oficial de Minecraft, ni está aprobado por Mojang o Microsoft o asociado con ellos.",
@@ -2114,11 +2114,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/mods-2.7.0.nexomod",
-      "sha256": "00d51ad1001b1288c29a1ba5652400c05ac9fe568dabb44adea710df405b1ba4",
-      "tamano": 215158,
+      "paquete": "paquetes/mods-2.8.0.nexomod",
+      "sha256": "8c6e12c33aa510a584a70d401a4da721189c3e28dd8b349f5ca0fbc727278d06",
+      "tamano": 217570,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "2.8.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "2.7.0",
           "fecha": "2026-12-24",
