@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 134,
-  "fecha": "2026-12-26T05:36:36.793Z",
+  "secuencia": 135,
+  "fecha": "2026-12-26T05:36:42.256Z",
   "modulos": [
     {
       "ficha": {
@@ -499,14 +499,15 @@
       "ficha": {
         "id": "mindmap",
         "nombre": "MindMap",
-        "version": "1.2.2",
+        "version": "1.3.0",
         "categoria": "estudio",
         "resumen": "Mapas de ideas con ramas, imágenes, iconos y modo presentación.",
         "descripcion": "Organiza tus ideas en mapas: idea central, ramas de colores, ideas sueltas conectadas como referencia y líneas extra con texto. Cada idea puede llevar icono, imagen, categoría, descripción, notas y links. Ordénalo a los lados, a la derecha o hacia abajo, y elige su estilo: Neón, Orgánico o Tarjetas. Busca dentro del mapa, preséntalo rama por rama y expórtalo como PNG, SVG o esquema Markdown (que también puedes importar). Con atajos de teclado para trabajar rápido. Se sincroniza con tu Drive.",
         "color": "#39e0c0",
         "nucleoMinimo": "0.6.0",
         "permisos": [
-          "enlaces"
+          "enlaces",
+          "portapapeles"
         ],
         "aprovecha": [
           {
@@ -539,11 +540,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/mindmap-1.2.2.nexomod",
-      "sha256": "aa82bdcc565e5287fa1a572b53ad76571b914e6590189f7aa21594ef219c11b8",
-      "tamano": 169364,
+      "paquete": "paquetes/mindmap-1.3.0.nexomod",
+      "sha256": "f804ea143e8de6f1792472dbb797511779457075ce1ee60d657f6ea895076d73",
+      "tamano": 171814,
       "publicado": "2026-12-09",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.2.2",
           "fecha": "2026-12-24",
