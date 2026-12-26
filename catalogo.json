@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 128,
-  "fecha": "2026-12-26T01:51:54.036Z",
+  "secuencia": 129,
+  "fecha": "2026-12-26T01:52:18.089Z",
   "modulos": [
     {
       "ficha": {
@@ -1944,10 +1944,10 @@
       "ficha": {
         "id": "project-hub",
         "nombre": "Project Hub",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "creacion",
         "resumen": "Tus proyectos de programación y tus snippets y prompts: ejecútalos, ábrelos en VS Code y copia tu código en un clic.",
-        "descripcion": "Registra tus proyectos (o importa una carpeta con muchos) y Nexo adivina con qué comando se ejecutan: npm, Python, .NET, Android y más. ▶ Ejecutar lo corre en segundo plano (sin ventanas negras) y ves lo que escribe en «Ver registro»; también lo abres en VS Code, en el Explorador o su página en tu navegador. Ordénalos en carpetas, con favoritos y los abiertos hace poco. Guarda snippets de código con colores y prompts por secciones con {{variables}}, con carpetas, etiquetas y lenguajes; cada proyecto muestra los suyos. También recibe el Python de tus algoritmos de Logic Foundry. Tus snippets se sincronizan con tu Drive; la lista de proyectos se queda en cada PC.",
+        "descripcion": "Registra tus proyectos (o importa una carpeta con muchos) y Nexo adivina con qué comando se ejecutan: npm, Python, .NET, Android y más. ▶ Ejecutar lo corre en segundo plano (sin ventanas negras) y ves lo que escribe en «Ver registro»; también lo abres en VS Code, en el Explorador o su página en tu navegador. Ordénalos en carpetas, con favoritos y los abiertos hace poco. Guarda snippets de código con colores y prompts por secciones con {{variables}}, con carpetas, etiquetas y lenguajes; cada proyecto muestra los suyos. Con Code Atlas ves el mapa de cada proyecto. También recibe el Python de tus algoritmos de Logic Foundry. Tus snippets se sincronizan con tu Drive; la lista de proyectos se queda en cada PC.",
         "color": "#36d6bd",
         "nucleoMinimo": "0.11.0",
         "permisos": [
@@ -1955,7 +1955,16 @@
           "portapapeles",
           "enlaces"
         ],
-        "aprovecha": [],
+        "aprovecha": [
+          {
+            "con": "code-atlas",
+            "texto": "Ver el mapa de tus proyectos",
+            "lee": [],
+            "envia": [
+              "carpeta"
+            ]
+          }
+        ],
         "comparte": [],
         "recibe": [
           {
@@ -1965,11 +1974,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/project-hub-1.2.0.nexomod",
-      "sha256": "9038ea4b9d7402a393b9db564f2f8b683cd24cf9098064efb19b4db636b3cb5b",
-      "tamano": 164747,
+      "paquete": "paquetes/project-hub-1.3.0.nexomod",
+      "sha256": "423d4a31844f3a3efd426266ca3bf44160f6fe2e0185dec990ca6b4ca21b22c2",
+      "tamano": 164956,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-25",
+          "cambios": "Conection"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-24",
