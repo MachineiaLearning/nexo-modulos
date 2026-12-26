@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 148,
-  "fecha": "2026-12-26T05:39:48.378Z",
+  "secuencia": 149,
+  "fecha": "2026-12-26T05:39:53.554Z",
   "modulos": [
     {
       "ficha": {
@@ -2242,10 +2242,10 @@
       "ficha": {
         "id": "data-canvas",
         "nombre": "Data Canvas",
-        "version": "1.1.0",
+        "version": "1.2.0",
         "categoria": "creacion",
         "resumen": "Haz láminas con tus datos: gráficas, diagramas, formas e imágenes.",
-        "descripcion": "Trae tus datos de un archivo de Excel o CSV, de tu módulo Tabla, pegados o escritos ahí mismo. Marca las columnas que quieres ver y te sugiere cómo: columnas, barras, línea, área, dona, puntos, un número grande o una tabla, con para qué sirve cada una. Si cambias una casilla, la gráfica cambia al momento. Luego acomoda todo en una lámina: mueve y cambia de tamaño cada cosa con guías que la alinean, escribe textos, resalta lo importante, une formas con flechas, pon iconos y fotos, y cambia los colores de toda la hoja de un toque. Escribe una lista y se vuelve un diagrama: pasos, ciclo, pirámide, árbol, línea de tiempo o comparación. Empieza en blanco o con una plantilla, y guarda las tuyas. Desde Artículos puedes llevar un texto completo: encuentra sus listas, tablas, fechas, imágenes y conexiones, y las convierte en gráficas y diagramas, en una lámina o en un documento de varias hojas con su PDF. Cada pieza se edita igual que las gráficas de tus tablas: sus números, la forma, el orden y la escala. Si después cambias el artículo, la pones al día sin perder lo que acomodaste. Preséntala en pantalla completa: al pasar el mouse se leen los números y con un clic se acerca una gráfica. Guárdala como imagen PNG, PDF o SVG. Todo se hace en tu PC, sin internet.",
+        "descripcion": "Trae tus datos de un archivo de Excel o CSV, de tu módulo Tabla, de Finanzas, Hábitos o Rendimiento, pegados o escritos ahí mismo. Marca las columnas que quieres ver y te sugiere cómo: columnas, barras, línea, área, dona, puntos, un número grande o una tabla, con para qué sirve cada una. Si cambias una casilla, la gráfica cambia al momento. Luego acomoda todo en una lámina: mueve y cambia de tamaño cada cosa con guías que la alinean, escribe textos, resalta lo importante, une formas con flechas, pon iconos y fotos, y cambia los colores de toda la hoja de un toque. Escribe una lista y se vuelve un diagrama: pasos, ciclo, pirámide, árbol, línea de tiempo o comparación. Empieza en blanco o con una plantilla, y guarda las tuyas. Desde Artículos puedes llevar un texto completo: encuentra sus listas, tablas, fechas, imágenes y conexiones, y las convierte en gráficas y diagramas, en una lámina o en un documento de varias hojas con su PDF. Cada pieza se edita igual que las gráficas de tus tablas: sus números, la forma, el orden y la escala. Si después cambias el artículo, la pones al día sin perder lo que acomodaste. Preséntala en pantalla completa: al pasar el mouse se leen los números y con un clic se acerca una gráfica. Guárdala como imagen PNG, PDF o SVG. Todo se hace en tu PC, sin internet.",
         "color": "#ff8f6b",
         "nucleoMinimo": "1.0.2",
         "permisos": [
@@ -2275,6 +2275,30 @@
               "fotos"
             ],
             "envia": []
+          },
+          {
+            "con": "finanzas",
+            "texto": "Traer tus ingresos y gastos por mes y por categoría",
+            "lee": [
+              "graficas"
+            ],
+            "envia": []
+          },
+          {
+            "con": "habitos",
+            "texto": "Traer cuánto cumples tus hábitos",
+            "lee": [
+              "graficas"
+            ],
+            "envia": []
+          },
+          {
+            "con": "rendimiento",
+            "texto": "Traer tus entrenamientos por semana, tu cuerpo y tus récords",
+            "lee": [
+              "graficas"
+            ],
+            "envia": []
           }
         ],
         "comparte": [],
@@ -2282,15 +2306,24 @@
           {
             "tipo": "articulo",
             "texto": "Convertir un artículo en una lámina"
+          },
+          {
+            "tipo": "abrir",
+            "texto": "Abrir una de tus láminas"
           }
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/data-canvas-1.1.0.nexomod",
-      "sha256": "e56c0b65c1ccb95bc545daefa04160b2ffcd26d446bbfa8806070b2666d5c31c",
-      "tamano": 359483,
+      "paquete": "paquetes/data-canvas-1.2.0.nexomod",
+      "sha256": "8a0a919943ceb9cfea0ec6832cc41011c84f4c2030126283decd0f9c1b41d860",
+      "tamano": 362877,
       "publicado": "2026-12-24",
       "versiones": [
+        {
+          "version": "1.2.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.1.0",
           "fecha": "2026-12-25",
