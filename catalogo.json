@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 129,
-  "fecha": "2026-12-26T01:52:18.089Z",
+  "secuencia": 130,
+  "fecha": "2026-12-26T01:52:42.592Z",
   "modulos": [
     {
       "ficha": {
@@ -2280,6 +2280,41 @@
       "paquete": "paquetes/language-architect-1.0.0.nexomod",
       "sha256": "8f5ac59ff9560b9fa8a346af2a53d2c87561cf64c685e6d0f8c1d32b2830d2df",
       "tamano": 182076,
+      "publicado": "2026-12-25",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-25",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "code-atlas",
+        "nombre": "Code Atlas",
+        "version": "1.0.0",
+        "categoria": "estudio",
+        "resumen": "Mira tu proyecto de código como un mapa: qué archivos tiene y cómo se conectan.",
+        "descripcion": "Elige la carpeta de un proyecto y Code Atlas dibuja su mapa: cada archivo es un punto (más grande = más líneas) y cada línea dice cuál usa a cuál. Prende las zonas para ver de qué parte es cada uno, busca un archivo, una clase o una función, y salta directo a su código. Encuentra posibles fallos, código repetido y qué función usa a cuál, y abre cualquier archivo en VS Code en su renglón. Lee JavaScript y TypeScript (también dentro de Svelte, Vue y HTML), Python, Java, C/C++ y C#. Solo lee: nunca cambia tu proyecto, no lo ejecuta y tu código no sale de tu PC.",
+        "color": "#5cc8ff",
+        "nucleoMinimo": "1.0.7",
+        "permisos": [
+          "archivos:elegidos"
+        ],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [
+          {
+            "tipo": "carpeta",
+            "texto": "Ver el mapa de un proyecto"
+          }
+        ],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/code-atlas-1.0.0.nexomod",
+      "sha256": "9364971e0bc58e92494b77d77650e5f3a336f89e6dd5912afe2f880524c73131",
+      "tamano": 409055,
       "publicado": "2026-12-25",
       "versiones": [
         {
