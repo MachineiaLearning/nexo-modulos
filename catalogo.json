@@ -1,20 +1,21 @@
 {
   "formato": 1,
-  "secuencia": 132,
-  "fecha": "2026-12-26T04:21:50.996Z",
+  "secuencia": 133,
+  "fecha": "2026-12-26T05:36:30.382Z",
   "modulos": [
     {
       "ficha": {
         "id": "texto",
         "nombre": "Texto",
-        "version": "1.3.1",
+        "version": "1.4.0",
         "categoria": "estudio",
         "resumen": "Apuntes con formato e imágenes que el texto rodea.",
         "descripcion": "Escribe apuntes con títulos, tamaños, colores, marcatextos, links, alineado, listas, casillas y citas. Pega, arrastra o inserta imágenes y acomódalas a la izquierda, a la derecha o al centro: el texto las rodea solo. Muévelas arrastrándolas entre los renglones y agrándalas desde su esquina. Tus textos se guardan solos y se sincronizan con tu Drive.",
         "color": "#22b8cf",
         "nucleoMinimo": "0.3.0",
         "permisos": [
-          "enlaces"
+          "enlaces",
+          "portapapeles"
         ],
         "aprovecha": [
           {
@@ -47,11 +48,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/texto-1.3.1.nexomod",
-      "sha256": "487e2740c6762c1a54b744e0e256d6c16904b6c1db96bb1bf8b4ac9eadb0a6bc",
-      "tamano": 217385,
+      "paquete": "paquetes/texto-1.4.0.nexomod",
+      "sha256": "f62a9ccd14f8a9e82a0fbb6a32bd2569932148fe6b9224995c548e3915b7046e",
+      "tamano": 219890,
       "publicado": "2026-12-08",
       "versiones": [
+        {
+          "version": "1.4.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.3.1",
           "fecha": "2026-12-24",
