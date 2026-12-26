@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 144,
-  "fecha": "2026-12-26T05:39:27.699Z",
+  "secuencia": 145,
+  "fecha": "2026-12-26T05:39:32.758Z",
   "modulos": [
     {
       "ficha": {
@@ -2150,7 +2150,7 @@
       "ficha": {
         "id": "creator-studio",
         "nombre": "Creator Studio",
-        "version": "1.5.1",
+        "version": "1.6.0",
         "categoria": "creacion",
         "resumen": "De la idea al video publicado: ideas, producción, títulos y tu calendario, en un estudio tipo app de edición.",
         "descripcion": "Organiza tus videos de YouTube (normales y Shorts), directos de Twitch y Reels de Instagram de principio a fin. Anota ideas con categorías, etiquetas, enlaces e imágenes, apruébalas y conviértelas en video. Cada video tiene su espacio: etapas (idea, guion, grabación, edición, publicado), checklist automático según la plataforma, lista de tomas, horas por etapa, varios títulos y recortes derivados (Shorts o Reels que salen de un video largo). En Inicio ves lo que está en producción, lo pendiente, la actividad y una línea de tiempo del mes donde arrastras cada video para cambiar su fecha. Nuevo: el GUION por escenas (capítulos con su minuto, notas internas, notas de edición, comentarios, versiones, plantillas, duración estimada, teleprompter y exportar a PDF o TXT) y el KIT DE PUBLICACIÓN (descripción con capítulos y tus redes, etiquetas, todo listo para copiar). Nuevo: MEDIOS, la biblioteca de tus archivos (videos, música, imágenes, fuentes) SIN copiarlos: carpetas vigiladas que se ponen al día solas, repetidos, favoritos, etiquetas, visor, licencias y créditos que llegan solos al kit, y el archivo del proyecto de tu editor a un clic. Nuevo: MINIATURAS por versiones (agregar archivo, Ctrl+V, soltar o desde Medios), revisión de tamaño y peso para YouTube, comentarios, comparar todas o A contra B y verla chiquita como en el celular. Nuevo: CALENDARIO EDITORIAL (mes, semana y lista) con fecha de publicación y «listo para», videos por agendar y atrasados, arrastrar para cambiar fechas y filtros por plataforma y estado. Nuevo: ESTADÍSTICAS DE YOUTUBE (conecta tu canal, solo lectura): vistas, tiempo visto, CTR, retención, suscriptores e interacciones contra tu promedio, y «¿Rindió?» de cada video en sus primeros 30 días. Se sincroniza con tu Drive (Medios se queda en cada PC).",
@@ -2167,11 +2167,16 @@
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/creator-studio-1.5.1.nexomod",
-      "sha256": "78bfee9d11098d087e7c22d93e4cdd748efea2cc18104b1a46beb15348ad42f4",
-      "tamano": 251533,
+      "paquete": "paquetes/creator-studio-1.6.0.nexomod",
+      "sha256": "7fecd2d570140617ab83ebf3b58c5c60ed70e0eb6010f7827392176da789df93",
+      "tamano": 253943,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "1.6.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.5.1",
           "fecha": "2026-12-24",
