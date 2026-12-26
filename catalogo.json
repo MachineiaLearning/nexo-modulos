@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 152,
-  "fecha": "2026-12-26T05:40:12.453Z",
+  "secuencia": 153,
+  "fecha": "2026-12-26T05:40:17.238Z",
   "modulos": [
     {
       "ficha": {
@@ -2345,7 +2345,7 @@
       "ficha": {
         "id": "logic-foundry",
         "nombre": "Logic Foundry",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "categoria": "estudio",
         "resumen": "Arma algoritmos con nodos y cables, y míralos correr paso a paso.",
         "descripcion": "Construye un programa sin escribir todo el código: une nodos con cables para guardar datos, listas y diccionarios, repetir, decidir, mostrar resultados y hacer tus propias funciones. Luego avanza paso a paso (o regresa): cada paso te dice con palabras qué pasó, qué nodo corre y cuánto vale cada variable. Antes de correr te avisa de errores comunes, como un ciclo que nunca termina. Si algo está mal, se detiene en el nodo que falla y te explica por qué. A un lado ves el mismo algoritmo escrito en Python, con la línea que corre marcada: cópialo o guárdalo en Project Hub. Trae ejemplos listos para abrir y cambiar. Corre dentro de Nexo: no necesitas instalar nada.",
@@ -2368,11 +2368,16 @@
         "recibe": [],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/logic-foundry-1.2.0.nexomod",
-      "sha256": "5ffcb89f178e1bc50e3c2add900a4791f688e564de7bc3b0bb4eadeda71cf870",
-      "tamano": 171311,
+      "paquete": "paquetes/logic-foundry-1.2.1.nexomod",
+      "sha256": "a72c53d01201ce73b6fbdeaa6c75a985e027cee4862329ec7055be615d654d5b",
+      "tamano": 173844,
       "publicado": "2026-12-24",
       "versiones": [
+        {
+          "version": "1.2.1",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-24",
