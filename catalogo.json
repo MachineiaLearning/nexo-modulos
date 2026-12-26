@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 147,
-  "fecha": "2026-12-26T05:39:43.281Z",
+  "secuencia": 148,
+  "fecha": "2026-12-26T05:39:48.378Z",
   "modulos": [
     {
       "ficha": {
@@ -1793,14 +1793,15 @@
       "ficha": {
         "id": "rendimiento",
         "nombre": "Rendimiento y rutinas",
-        "version": "1.2.1",
+        "version": "1.3.0",
         "categoria": "personal",
         "resumen": "Tus rutinas de pesas y boxeo, tus récords, qué músculos están listos, tu cuerpo y tus suplementos.",
         "descripcion": "Arma tus rutinas de pesas y boxeo (con semanas A y B si quieres), anota tus entrenamientos a partir de lo que levantaste la vez pasada y mira tus récords. Un dibujo del cuerpo te dice qué músculos están listos y cuáles siguen cansados. Cada mes apunta tu peso, tus medidas y fotos para comparar, y lleva la cuenta de tus suplementos. Se ve en el Calendario, te avisa con Notificaciones, suma a tus metas de Objetivos y marca tus Hábitos. Se sincroniza con tu Drive.",
         "color": "#fa5252",
         "nucleoMinimo": "0.8.0",
         "permisos": [
-          "enlaces"
+          "enlaces",
+          "portapapeles"
         ],
         "aprovecha": [
           {
@@ -1836,6 +1837,10 @@
           {
             "clave": "tablero",
             "texto": "Tu resumen (para el Dashboard)"
+          },
+          {
+            "clave": "graficas",
+            "texto": "Tus totales por semana, tu cuerpo por mes y tus récords (para Data Canvas)"
           }
         ],
         "recibe": [
@@ -1850,11 +1855,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/rendimiento-1.2.1.nexomod",
-      "sha256": "03ae737208fb9d843ed5ec75316ba25c49081ffbe53317932afda4d646efd537",
-      "tamano": 174726,
+      "paquete": "paquetes/rendimiento-1.3.0.nexomod",
+      "sha256": "a5bfac9c021c5dcbcb4fdb8bf963b30baa5a9c4a89b4a49fa89e4ccb056183f9",
+      "tamano": 177556,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.2.1",
           "fecha": "2026-12-24",
