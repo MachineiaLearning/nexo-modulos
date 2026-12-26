@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 143,
-  "fecha": "2026-12-26T05:39:17.808Z",
+  "secuencia": 144,
+  "fecha": "2026-12-26T05:39:27.699Z",
   "modulos": [
     {
       "ficha": {
@@ -2022,7 +2022,7 @@
       "ficha": {
         "id": "project-hub",
         "nombre": "Project Hub",
-        "version": "1.3.0",
+        "version": "1.4.0",
         "categoria": "creacion",
         "resumen": "Tus proyectos de programación y tus snippets y prompts: ejecútalos, ábrelos en VS Code y copia tu código en un clic.",
         "descripcion": "Registra tus proyectos (o importa una carpeta con muchos) y Nexo adivina con qué comando se ejecutan: npm, Python, .NET, Android y más. ▶ Ejecutar lo corre en segundo plano (sin ventanas negras) y ves lo que escribe en «Ver registro»; también lo abres en VS Code, en el Explorador o su página en tu navegador. Ordénalos en carpetas, con favoritos y los abiertos hace poco. Guarda snippets de código con colores y prompts por secciones con {{variables}}, con carpetas, etiquetas y lenguajes; cada proyecto muestra los suyos. Con Code Atlas ves el mapa de cada proyecto. También recibe el Python de tus algoritmos de Logic Foundry. Tus snippets se sincronizan con tu Drive; la lista de proyectos se queda en cada PC.",
@@ -2052,11 +2052,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/project-hub-1.3.0.nexomod",
-      "sha256": "423d4a31844f3a3efd426266ca3bf44160f6fe2e0185dec990ca6b4ca21b22c2",
-      "tamano": 164956,
+      "paquete": "paquetes/project-hub-1.4.0.nexomod",
+      "sha256": "3f77ec8ea26f132df4dd573bd18ae829f6ef5001a0b90f1da4235a0ed5c3d79a",
+      "tamano": 167296,
       "publicado": "2026-12-14",
       "versiones": [
+        {
+          "version": "1.4.0",
+          "fecha": "2026-12-25",
+          "cambios": "Fix"
+        },
         {
           "version": "1.3.0",
           "fecha": "2026-12-25",
