@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 155,
-  "fecha": "2026-12-30T01:01:53.568Z",
+  "secuencia": 156,
+  "fecha": "2026-12-30T01:02:09.239Z",
   "modulos": [
     {
       "ficha": {
@@ -2546,6 +2546,48 @@
       "paquete": "paquetes/data-forge-1.0.0.nexomod",
       "sha256": "9d65d9dcd2ea195612afc5dcf4ca5a56547468f403660f3a8dfabdfe0b251aa7",
       "tamano": 194554,
+      "publicado": "2026-12-29",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-29",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "neuronal-observatory",
+        "nombre": "Neuronal Observatory",
+        "version": "1.0.0",
+        "categoria": "creacion",
+        "resumen": "Mira por dentro cómo piensa una red neuronal.",
+        "descripcion": "Arma una red neuronal pequeña y mira qué hace cada parte. Cada neurona te enseña qué zona de los datos detecta; tócala para ver sus cuentas y mover sus pesos y su sesgo. El resultado cambia al momento. Entrénala desde cero y mira cómo aprende: el error baja, los aciertos suben y las zonas toman forma, y con una barra regresas a cualquier vuelta. Prueba con compuertas, círculos, lunas o espirales, y compara las cuatro funciones de activación lado a lado. También puedes usar los datasets que hiciste en Data Forge. Nada necesita internet.",
+        "color": "#8b5cf6",
+        "nucleoMinimo": "0.13.0",
+        "permisos": [],
+        "aprovecha": [
+          {
+            "con": "data-forge",
+            "texto": "Entrenar tus redes con los datasets que creaste",
+            "lee": [
+              "datasets"
+            ],
+            "envia": []
+          }
+        ],
+        "comparte": [
+          {
+            "clave": "redes",
+            "texto": "Tus redes (para examinarlas en Model Arena)"
+          }
+        ],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/neuronal-observatory-1.0.0.nexomod",
+      "sha256": "fcb46b95e0ccd0840139f5bbb5e0e7b82c4a8b85ff76295464e51e565a7277ed",
+      "tamano": 165684,
       "publicado": "2026-12-29",
       "versiones": [
         {
