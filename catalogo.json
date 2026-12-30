@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 154,
-  "fecha": "2026-12-26T05:40:22.009Z",
+  "secuencia": 155,
+  "fecha": "2026-12-30T01:01:53.568Z",
   "modulos": [
     {
       "ficha": {
@@ -2518,6 +2518,39 @@
         {
           "version": "1.0.0",
           "fecha": "2026-12-25",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "data-forge",
+        "nombre": "Data Forge",
+        "version": "1.0.0",
+        "categoria": "creacion",
+        "resumen": "Crea datos inventados para practicar Machine Learning.",
+        "descripcion": "Diseña un dataset a tu medida: elige si quieres predecir un grupo o un número, agrega variables (números, categorías, sí o no, fechas) y decide cuánto influye cada una. Empieza con un ejemplo listo, como flores, casas o dos lunas, y mira tus datos en una tabla, en gráficas y en un mapa de puntos. Ensúcialos como los datos reales, con ruido, casillas vacías, valores raros o grupos disparejos, y compáralos con los limpios. Con los niveles sale el mismo problema del más fácil al más difícil, y dos modelos sencillos te dicen cuánto se puede acertar en cada uno. Luego guárdalos en CSV, JSON o Parquet, completos o separados en entrenamiento y prueba. El mismo código da siempre los mismos datos, así puedes repetir un experimento. Nada necesita internet.",
+        "color": "#39e0c0",
+        "nucleoMinimo": "0.13.0",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [
+          {
+            "clave": "datasets",
+            "texto": "Tus datasets de grupos (para entrenar una red en Neuronal Observatory)"
+          }
+        ],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/data-forge-1.0.0.nexomod",
+      "sha256": "9d65d9dcd2ea195612afc5dcf4ca5a56547468f403660f3a8dfabdfe0b251aa7",
+      "tamano": 194554,
+      "publicado": "2026-12-29",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-29",
           "cambios": "Version 1"
         }
       ]
