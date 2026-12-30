@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 156,
-  "fecha": "2026-12-30T01:02:09.239Z",
+  "secuencia": 157,
+  "fecha": "2026-12-30T01:02:22.309Z",
   "modulos": [
     {
       "ficha": {
@@ -2588,6 +2588,46 @@
       "paquete": "paquetes/neuronal-observatory-1.0.0.nexomod",
       "sha256": "fcb46b95e0ccd0840139f5bbb5e0e7b82c4a8b85ff76295464e51e565a7277ed",
       "tamano": 165684,
+      "publicado": "2026-12-29",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-29",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "model-arena",
+        "nombre": "Model Arena",
+        "version": "1.0.0",
+        "categoria": "creacion",
+        "resumen": "Pon a prueba modelos de IA con el mismo examen.",
+        "descripcion": "Haz el mismo examen a varios modelos de IA de tu computadora y mira quién acierta. Cada pregunta es un renglón y cada modelo una columna: toca una casilla para leer lo que contestó, la respuesta correcta y cuánto tardó. Todos contestan con las mismas condiciones y de uno en uno. Necesita Ollama, un programa gratuito que corre los modelos en tu PC: lo que preguntas no sale de ella. Las redes que entrenas en Neuronal Observatory también se examinan, con datos que nunca vieron y sin Ollama.",
+        "color": "#8b5cf6",
+        "nucleoMinimo": "1.0.9",
+        "permisos": [
+          "ia",
+          "enlaces"
+        ],
+        "aprovecha": [
+          {
+            "con": "neuronal-observatory",
+            "texto": "Examinar las redes que entrenaste",
+            "lee": [
+              "redes"
+            ],
+            "envia": []
+          }
+        ],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "index.html"
+      },
+      "paquete": "paquetes/model-arena-1.0.0.nexomod",
+      "sha256": "3ccb6bd0cb25a5600c8474f1a9409f2f49a60f1ec15ceb1432358d65b017e60a",
+      "tamano": 179570,
       "publicado": "2026-12-29",
       "versiones": [
         {
