@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 157,
-  "fecha": "2026-12-30T01:02:22.309Z",
+  "secuencia": 158,
+  "fecha": "2026-12-31T01:36:18.202Z",
   "modulos": [
     {
       "ficha": {
@@ -1403,15 +1403,16 @@
       "ficha": {
         "id": "proyectos",
         "nombre": "Proyectos",
-        "version": "1.2.0",
+        "version": "1.3.0",
         "categoria": "organizacion",
         "resumen": "Tableros con columnas para tus proyectos: tareas, pasos, archivos, tiempo y avance.",
-        "descripcion": "Organiza cada proyecto en un tablero: arrastra sus tareas entre columnas y mira cuánto llevas. Cada tarea tiene pasos, notas, comentarios, imágenes y archivos, etiquetas de color, fecha límite, hora para trabajarla y cronómetro. Marca qué tarea espera a otra. Míralo como tablero, lista, calendario o historial, y lo próximo de todos tus proyectos junto. Con plantillas (videojuego, escuela, programa, video o las tuyas), deshacer y sincronización con tu Drive. Se conecta con el Calendario, Objetivos, Documentos, Artículos y el Cuaderno.",
+        "descripcion": "Organiza cada proyecto en un tablero: arrastra sus tareas entre columnas y mira cuánto llevas. Cada tarea tiene pasos, notas, comentarios, imágenes y archivos, etiquetas de color, fecha límite, hora para trabajarla y cronómetro. Marca qué tarea espera a otra. Míralo como tablero, lista, calendario o historial, y lo próximo de todos tus proyectos junto. Con plantillas (videojuego, escuela, programa, video o las tuyas), deshacer y sincronización con tu Drive. Con el complemento Ideas, cada proyecto gana un plano para su lluvia de ideas. Se conecta con el Calendario, Objetivos, Documentos, Artículos y el Cuaderno.",
         "color": "#b48cff",
         "nucleoMinimo": "0.8.0",
         "permisos": [
           "abrir-documentos",
-          "portapapeles"
+          "portapapeles",
+          "enlaces"
         ],
         "aprovecha": [
           {
@@ -1492,11 +1493,16 @@
         ],
         "entrada": "index.html"
       },
-      "paquete": "paquetes/proyectos-1.2.0.nexomod",
-      "sha256": "df50711806ea03b12ad2b7111628b5809f7cc77ecaaf720d396003ed2b248f72",
-      "tamano": 168091,
+      "paquete": "paquetes/proyectos-1.3.0.nexomod",
+      "sha256": "46b2542f4a904ff00f6910db73666661f51087ac1324af052810adf323b2546b",
+      "tamano": 169244,
       "publicado": "2026-12-10",
       "versiones": [
+        {
+          "version": "1.3.0",
+          "fecha": "2026-12-30",
+          "cambios": "Fix"
+        },
         {
           "version": "1.2.0",
           "fecha": "2026-12-25",
