@@ -1,7 +1,7 @@
 {
   "formato": 1,
-  "secuencia": 158,
-  "fecha": "2026-12-31T01:36:18.202Z",
+  "secuencia": 159,
+  "fecha": "2026-12-31T01:36:37.104Z",
   "modulos": [
     {
       "ficha": {
@@ -2639,6 +2639,35 @@
         {
           "version": "1.0.0",
           "fecha": "2026-12-29",
+          "cambios": "Version 1"
+        }
+      ]
+    },
+    {
+      "ficha": {
+        "id": "ideas",
+        "nombre": "Ideas",
+        "version": "1.0.0",
+        "categoria": "organizacion",
+        "resumen": "Un plano sin límite para las ideas de cada proyecto: notas que mueves y conectas a tu gusto.",
+        "descripcion": "Un complemento de Proyectos: cada proyecto gana la vista «Ideas», un plano sin límite para la lluvia de ideas. Escribe notas, arrástralas a donde quieras y conéctalas con flechas que pueden llevar nombre; las flechas las siguen siempre. Nada es una tarea ni tiene que estar conectado, y no cambia el avance del proyecto. Acerca, aleja, deshaz con Ctrl+Z y se sincroniza con tu Drive.",
+        "color": "#b48cff",
+        "nucleoMinimo": "1.0.2",
+        "permisos": [],
+        "aprovecha": [],
+        "comparte": [],
+        "recibe": [],
+        "entrada": "complemento.js",
+        "complementoDe": "proyectos"
+      },
+      "paquete": "paquetes/ideas-1.0.0.nexomod",
+      "sha256": "7183b9f0302aa17b779073428b4768b2e00564371869d1b319fb90ab0f811053",
+      "tamano": 219996,
+      "publicado": "2026-12-30",
+      "versiones": [
+        {
+          "version": "1.0.0",
+          "fecha": "2026-12-30",
           "cambios": "Version 1"
         }
       ]
